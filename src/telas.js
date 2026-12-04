@@ -145,7 +145,7 @@
     else acoes = `<p class="fala centro">${r === 'rival' ? 'Ouviu algo proibido? Avise o juiz!' : 'Solta os palpites em voz alta! 📣'}</p>${reacoes(x)}`;
     const ult = S.cur.log[S.cur.log.length - 1], seq = J.sequencia(S.cur.log), quem = S.kind === 'local' ? (S.players.length && nomeDe(S, S.passer)) || unidade(S, S.cur.unit).name : nomeDe(S, S.passer);
     return `<div class="partida"><div class="col-info">${topo(x, esc(quem) + ' está passando')}${placar(x, S.cur.unit)}
-      <div class="relogio-linha"><div class="relogio" id="relogio" role="timer" aria-label="Tempo restante"><b></b></div><div class="marcador"><b>${S.cur.log.filter(e => e.res === 'hit').length}</b><small>acertos</small>${seq > 1 ? `<span>🔥 ${seq} seguidos</span>` : ''}</div></div>${efeitosDaVez(S)}</div>
+      <div class="relogio-linha"><div class="relogio" id="relogio" role="timer" aria-label="Tempo restante"><b></b><small>segundos</small></div><div class="marcador"><b>${S.cur.log.filter(e => e.res === 'hit').length}</b><small>acertos</small>${seq > 1 ? `<span>🔥 ${seq} seguidos</span>` : ''}</div></div>${efeitosDaVez(S)}</div>
     <div class="col-carta">${S.paused ? `<section class="painel centro"><h2>⏸ Jogo pausado</h2><p>A carta fica escondida.</p>${x.host ? btn('resume', '▶ Continuar', { cls: 'grande b-manga' }) : ''}</section>` : ve ? carta(S, S.card, x.cartaNova) : `<div id="mascote-turno">${M('pronto', { pq: true })}</div>`}
       ${!ve && ult ? `<p class="chip centro">Última carta: <b>${esc(ult.card.w)}</b> ${{ hit: '✔', foul: '✋', skip: '⏭' }[ult.res]}</p>` : ''}</div>
     <div class="col-acoes">${acoes}${controles(x)}</div></div>`;

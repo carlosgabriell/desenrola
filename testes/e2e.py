@@ -21,6 +21,24 @@ with sync_playwright() as p:
         else:
             pg.locator(f'[data-do={a}]').evaluate_all('(els,v)=>{const e=els.find(x=>x.dataset.v===v);if(!e)throw new Error("sem botão "+v);e.click()}',v)
     def overflow(pg): return pg.evaluate('document.documentElement.scrollWidth-document.documentElement.clientWidth')
+    def vertical_overflow(pg): return pg.evaluate('document.documentElement.scrollHeight-document.documentElement.clientHeight')
+    # A long ranking makes sure changing a filter cannot leave its controls scrolled away.
+    ctx,pg,errs=nova(vp=(360,740))
+    modos=['classico','sobrevivencia','relampago','festa','mimica']
+    times={}
+    for i in range(18):
+        metricas={'matches':i+1,'wins':i % 5,'hits':i*2,'best':i % 8,'top':i*3}
+        times[f'equipe{i}']={'name':f'Equipe {i+1}','matches':i+1,'wins':i % 5,'hits':i*2,'best':i % 8,'top':i*3,'run':0,'bestRun':0,'modes':{m:metricas for m in modos}}
+    pg.evaluate('(dados)=>localStorage.setItem("des2_dados",JSON.stringify(dados))',{'v':2,'partidas':[],'conquistas':{},'times':times,'total':0,'recentes':[]})
+    pg.reload(); pg.wait_for_selector('[data-do=local]')
+    check('início: sem rolagem vertical em celular',vertical_overflow(pg)<=0,str(vertical_overflow(pg)))
+    clica(pg,'tela','ranking')
+    pg.evaluate('window.scrollTo(0,document.documentElement.scrollHeight)')
+    check('ranking: teste começa após rolar a lista',pg.evaluate('scrollY')>0)
+    clica(pg,'filtro','classico')
+    estado=pg.evaluate("""(()=>{const b=document.querySelector('.filtro button[aria-pressed="true"]');if(!b)return null;const s=getComputedStyle(b),r=b.getBoundingClientRect();return {count:document.querySelectorAll('.filtro button').length,top:r.top,bottom:r.bottom,background:s.backgroundColor,color:s.color,scrollY}})()""")
+    check('ranking: filtro selecionado continua visível',bool(estado and estado['count']==6 and estado['top']>=0 and estado['bottom']<=740 and estado['scrollY']==0 and estado['background']=='rgb(255, 191, 31)' and estado['color']=='rgb(37, 16, 74)'),str(estado))
+    ctx.close()
     for modo in ['classico','sobrevivencia','relampago','festa','mimica']:
         ctx,pg,errs=nova()
         clica(pg,'local'); pg.wait_for_selector('[data-do=start]')
@@ -29,6 +47,7 @@ with sync_playwright() as p:
         clica(pg,'start'); pg.wait_for_selector('[data-do=begin]')
         clica(pg,'begin'); pg.wait_for_selector('.carta')
         check(f'{modo}: carta nova aparece com classe de entrada',pg.locator('.carta.nova').count()==1)
+        check(f'{modo}: cronômetro informa os segundos',pg.locator('.relogio small').inner_text().lower()=='segundos')
         txt=pg.inner_text('.carta')
         if modo=='mimica': check('mimica: carta sem lista de proibidas',pg.locator('.carta ul').count()==0 and 'mímica' in txt.lower())
         else: check(f'{modo}: carta com 5 proibidas',pg.locator('.carta ul li').count()==5)
@@ -42,6 +61,8 @@ with sync_playwright() as p:
         check(f'{modo}: sem erro de JS',not errs,str(errs[:2]))
         check(f'{modo}: sem rolagem horizontal',overflow(pg)<=0)
         if modo=='classico':
+            pg.add_style_tag(content='.confete,.fantasma{display:none!important}')
+            pg.wait_for_timeout(550)
             pg.screenshot(path='testes/capturas/turno-classico.png',full_page=True)
         ctx.close()
     # alertas do cronômetro
@@ -59,11 +80,12 @@ with sync_playwright() as p:
     check('recuperação: tela de jogo volta',pg.locator('[data-do=resume],[data-do=begin],.carta').count()>0)
     ctx.close()
     # telas e responsividade
-    for nome,vp in {'celular':(360,740),'iphone':(390,844),'paisagem':(844,390),'tablet':(768,1024),'notebook':(1366,768),'desktop':(1920,1080)}.items():
+    for nome,vp in {'celular':(360,740),'celular-baixo':(320,568),'iphone':(390,844),'paisagem':(844,390),'tablet':(768,1024),'notebook':(1366,768),'desktop':(1920,1080)}.items():
         ctx,pg,errs=nova(vp=vp)
         for t in ['inicio','tutorial','ranking','historico','conquistas','ajustes']:
             if t!='inicio': clica(pg,'tela',t); pg.wait_for_timeout(150)
             if overflow(pg)>0: check(f'{nome}/{t}: sem rolagem horizontal',False,str(overflow(pg)))
+            if t=='inicio': check(f'{nome}: início sem rolagem vertical',vertical_overflow(pg)<=0,str(vertical_overflow(pg)))
             if t!='inicio': pg.evaluate('window.scrollTo(0,0)'); clica(pg,'inicio') if pg.locator('[data-do=inicio]').count() else pg.reload()
             if t!='inicio': pg.wait_for_selector('[data-do=local]')
         check(f'{nome}: telas sem rolagem horizontal e sem erro',not errs,str(errs[:2]))

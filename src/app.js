@@ -339,7 +339,7 @@
     react(v) { enviar('react', { e: v }); },
     convite() { const t = ONLINE && !TESTE ? convite() : S.code; (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => aviso('Convite copiado!'), () => aviso(t)); },
     detalhe(v) { ui.detalheId = v; tela = 'detalhe'; render(true); },
-    filtro(v) { ui.filtro = v; render(); },
+    filtro(v) { ui.filtro = v; render(true); },
     limpar() { if (!confirmar('limpar')) return; const d = P.novo(); d.recentes = memDb.recentes; gravarDb(d); render(); },
     pref(v) { const [k, val] = v.split(':'); if (k === 'som') prefs.som = val === '1'; else prefs.alerta = val; aplicarPrefs(); render(); },
     testarsom() { if (!prefs.som) return aviso('O som está desligado.'); E.som('vitoria'); },

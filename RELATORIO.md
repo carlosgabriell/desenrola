@@ -60,6 +60,14 @@ Cobertura final:
 - `testes/capturas/inicio-desktop.png`
 
 ## Pendências
-- É necessário visualizar manualmente as capturas em tela clara para uma aprovação artística final.
+- Capturas verificadas visualmente no Chromium; ainda não houve teste em aparelhos físicos.
 - O modo online depende da publicação no Supabase já configurado em `src/config.js`; a hospedagem estática precisa estar ativa.
 - Itens amplos do pedido original que dependem de redesign completo de todas as telas não foram substituídos por reescritas grandes, preservando-se o funcionamento existente.
+
+## Ajustes de interface posteriores
+- Filtros do ranking mantêm contraste no estado selecionado e voltam ao topo após a mudança.
+- Corrigido o rótulo acessível oculto que acrescentava 1 px à altura do documento e acionava rolagem na tela inicial.
+- Início agora centraliza melhor os elementos, reduz espaçamentos em telas baixas e usa composição lado a lado em paisagem.
+- Cronômetro exibe a unidade em segundos.
+- E2E inclui dados longos no ranking e viewport móvel baixo; última execução: 23 testes de regras e 55 verificações E2E aprovados.
+- Captura adicional em `testes/capturas/inicio-celular-baixo.png`.
