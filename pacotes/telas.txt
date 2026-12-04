@@ -1,0 +1,69 @@
+@nome Filmes e desenhos
+@icone 🎬
+@cor #be123c
+@desc Histórias que passam nas telas e nos livros.
+@tipo temático
+@categoria filmes
+#1
+Shrek|Ogro,Verde,Pântano,Fiona,Burro|personagens
+Branca de Neve|Anões,Maçã,Sete,Bruxa,Princesa|personagens
+Cinderela|Sapato,Cristal,Meia-noite,Madrasta,Abóbora|personagens
+Peter Pan|Voar,Sininho,Crescer,Gancho,Terra do Nunca|personagens
+Pinóquio|Nariz,Mentira,Madeira,Gepeto,Boneco|personagens
+Procurando Nemo|Peixe,Mar,Dory,Palhaço,Pai
+Toy Story|Brinquedo,Woody,Buzz,Andy,Vaqueiro
+O Rei Leão|Simba,Mufasa,África,Scar,Hakuna
+Frozen|Gelo,Elsa,Anna,Neve,Olaf
+Os Três Porquinhos|Lobo,Casa,Soprar,Palha,Tijolo
+Chapeuzinho Vermelho|Lobo,Vovó,Floresta,Cesta,Capuz|personagens
+Turma da Mônica|Cebolinha,Coelho,Cascão,Magali,Gibi
+Scooby-Doo|Cachorro,Mistério,Salsicha,Fantasma,Biscoito|personagens
+Tom e Jerry|Gato,Rato,Perseguir,Queijo,Desenho
+Bob Esponja|Amarelo,Patrick,Mar,Hambúrguer,Calça|personagens
+Aladdin|Lâmpada,Gênio,Tapete,Jasmine,Desejo|personagens
+A Pequena Sereia|Ariel,Mar,Cauda,Voz,Ruiva
+Madagascar|Zoológico,Zebra,Leão,Pinguins,Girafa
+Os Incríveis|Família,Poderes,Herói,Vermelho,Zezé
+Minions|Amarelos,Banana,Gru,Óculos,Pequenos|personagens
+#2
+Moana|Mar,Ilha,Maui,Barco,Polinésia
+Up: Altas Aventuras|Balões,Casa,Velho,Voar,Escoteiro
+Ratatouille|Rato,Cozinha,Paris,Chef,Comida
+Divertida Mente|Emoções,Alegria,Tristeza,Cabeça,Raiva
+Monstros S.A.|Porta,Susto,Sulley,Mike,Grito
+A Era do Gelo|Mamute,Esquilo,Noz,Preguiça,Frio
+Carros|McQueen,Corrida,Vermelho,Mate,Pista
+Kung Fu Panda|Urso,Luta,China,Po,Macarrão
+Encanto|Colômbia,Família,Mirabel,Casa,Bruno
+Jurassic Park|Dinossauro,Parque,Ilha,Fóssil,DNA
+Titanic|Navio,Iceberg,Afundar,Jack,Rose
+Matilda|Livros,Poderes,Escola,Diretora,Menina
+Esqueceram de Mim|Natal,Menino,Ladrões,Sozinho,Armadilha
+Sítio do Picapau Amarelo|Emília,Boneca,Cuca,Narizinho,Lobato
+O Auto da Compadecida|João Grilo,Chicó,Nordeste,Suassuna,Cangaceiro
+De Volta para o Futuro|Carro,Tempo,Doutor,Marty,Passado
+E.T.|Dedo,Bicicleta,Alienígena,Telefone,Casa
+Mágico de Oz|Dorothy,Leão,Espantalho,Estrada,Tijolos
+Mary Poppins|Babá,Guarda-chuva,Voar,Crianças,Bolsa
+Como Treinar o Seu Dragão|Banguela,Viking,Voar,Soluço,Fogo
+#3
+Dublagem|Voz,Português,Ator,Filme,Falar
+Roteiro|Filme,Escrever,História,Texto,Autor
+Trailer|Prévia,Filme,Curto,Cinema,Antes
+Figurante|Ator,Fundo,Fala,Cena,Pequeno
+Dublê|Ator,Perigo,Cena,Substituir,Ação
+Bastidores|Atrás,Câmera,Gravação,Segredo,Palco
+Temporada|Série,Episódios,Estação,Nova,Parte
+Maratona|Série,Seguido,Corrida,Assistir,Horas
+Bilheteria|Ingresso,Dinheiro,Cinema,Venda,Sucesso
+Final feliz|Fim,Casal,Alegre,História,Conto
+Trilha sonora|Música,Filme,Canção,Tema,Fundo
+Câmera lenta|Devagar,Cena,Vídeo,Movimento,Efeito
+Oscar|Prêmio,Estatueta,Hollywood,Dourado,Cerimônia
+Documentário|Real,Filme,História,Fatos,Narrador
+Claquete|Ação,Gravar,Cena,Bater,Diretor
+Efeitos especiais|Computador,Explosão,Filme,Falso,Tela
+Protagonista|Principal,Personagem,História,Herói,Ator
+Cena pós-créditos|Final,Esperar,Letras,Herói,Surpresa
+Remake|Refazer,Novo,Antigo,Versão,Filme
+Classificação indicativa|Idade,Filme,Anos,Livre,Proibido

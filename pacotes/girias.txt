@@ -1,0 +1,39 @@
+@nome Gírias brasileiras
+@icone 🗣️
+@cor #6d28d9
+@desc Explique a gíria do seu jeito. Boa pra juntar gerações!
+@tipo especial
+@categoria girias
+#1
+Mico|Vergonha,Pagar,Macaco,Gafe,Público
+Rolê|Sair,Passeio,Amigos,Festa,Dar uma volta
+Bagunça|Desordem,Arrumar,Quarto,Zona,Sujeira
+Moleza|Fácil,Difícil,Preguiça,Mole,Simples
+Fofoqueiro|Contar,Segredo,Falar,Vida,Alheia
+Pão-duro|Dinheiro,Gastar,Mesquinho,Pagar,Avarento
+Cara de pau|Vergonha,Descarado,Folgado,Madeira,Atrevido
+Dar bolo|Faltar,Encontro,Esperar,Furar,Compromisso
+Puxar saco|Chefe,Bajular,Elogiar,Interesse,Agradar
+Chutar o balde|Desistir,Raiva,Largar,Tudo,Cansar
+#2
+Sextou|Sexta,Fim de semana,Festa,Comemorar,Trabalho
+Crush|Paixão,Gostar,Paquera,Interesse,Namoro
+Ranço|Raiva,Antipatia,Gostar,Nojo,Implicância
+Ficar de boa|Calmo,Tranquilo,Relaxar,Paz,Sossego
+Treta|Briga,Confusão,Discussão,Problema,Rolar
+Migué|Enganar,Desculpa,Mentira,Dar,Enrolar
+Pegar o beco|Ir,Embora,Sair,Rua,Vazar
+Mão na roda|Ajuda,Útil,Facilitar,Carro,Salvar
+Bater perna|Andar,Passear,Rua,Loja,Rodar
+Viajar na maionese|Delirar,Distraído,Absurdo,Pensar,Sentido
+#3
+Nó cego|Complicado,Pessoa,Corda,Difícil,Problema
+Do tempo do onça|Antigo,Velho,Muito,Época,Passado
+Fazer vista grossa|Fingir,Ver,Ignorar,Deixar,Passar
+Pisar na bola|Errar,Falhar,Vacilo,Decepcionar,Futebol
+Encher linguiça|Enrolar,Texto,Tempo,Nada,Completar
+Tirar o cavalinho da chuva|Desistir,Esperar,Ilusão,Esquecer,Iludir
+Lavar a égua|Ganhar,Aproveitar,Muito,Dinheiro,Sorte
+Cheio de nove horas|Exigente,Complicado,Frescura,Detalhe,Chato
+Chorar as pitangas|Reclamar,Lamentar,Triste,Desabafar,Fruta
+Descascar o abacaxi|Resolver,Problema,Difícil,Fruta,Casca

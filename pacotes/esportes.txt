@@ -1,0 +1,39 @@
+@nome Esporte total
+@icone 🏅
+@cor #166534
+@desc Muito além do futebol.
+@tipo temático
+@categoria esportes
+#1
+Vôlei|Rede,Bola,Saque,Mão,Quadra
+Natação|Piscina,Água,Nadar,Touca,Braçada
+Basquete|Cesta,Bola,Alto,Quicar,Quadra
+Corrida de rua|Correr,Tênis,Medalha,Quilômetro,Suor
+Judô|Quimono,Faixa,Luta,Japão,Tatame
+Tênis de mesa|Raquete,Bolinha,Rede,Pingue,Pequena
+Skate|Rodas,Manobra,Pista,Prancha,Radical
+Surfe|Onda,Prancha,Mar,Praia,Radical
+Boxe|Luva,Soco,Ringue,Luta,Nocaute
+Medalha|Ouro,Prata,Bronze,Pescoço,Prêmio
+#2
+Ginástica artística|Salto,Solo,Barra,Colante,Daiane
+São Silvestre|Corrida,Dezembro,Paulista,Último,Rua
+Xadrez|Peças,Rei,Rainha,Tabuleiro,Mate
+Fórmula 1|Carro,Corrida,Piloto,Pista,Velocidade
+Handebol|Mão,Gol,Quadra,Bola,Arremessar
+Escalada|Montanha,Parede,Corda,Subir,Altura
+Olimpíadas|Jogos,Anéis,Tocha,Medalha,Quatro
+Vôlei de praia|Areia,Dupla,Rede,Sol,Saque
+Esgrima|Espada,Máscara,Branco,Duelo,Tocar
+Arco e flecha|Alvo,Atirar,Mira,Cupido,Ponta
+#3
+Salto com vara|Altura,Barra,Atletismo,Pular,Colchão
+Revezamento|Bastão,Passar,Equipe,Correr,Quatro
+Hipismo|Cavalo,Salto,Cavaleiro,Obstáculo,Montar
+Canoagem|Remo,Água,Barco,Rio,Caiaque
+Curling|Gelo,Vassoura,Pedra,Inverno,Varrer
+Badminton|Peteca,Raquete,Rede,Asiático,Leve
+Triatlo|Três,Nadar,Pedalar,Correr,Prova
+Doping|Exame,Substância,Atleta,Proibido,Remédio
+Árbitro de vídeo|Revisão,Tela,Lance,Juiz,Cabine
+Recorde mundial|Marca,Bater,Melhor,Tempo,Atleta

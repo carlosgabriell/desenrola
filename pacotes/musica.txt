@@ -1,0 +1,69 @@
+@nome Música
+@icone 🎵
+@cor #a21caf
+@desc Ritmos, instrumentos e shows.
+@tipo temático
+@categoria musicas
+#1
+Violão|Corda,Tocar,Instrumento,Dedos,Madeira
+Bateria|Tambor,Baqueta,Prato,Barulho,Celular
+Cantor|Voz,Música,Show,Palco,Artista
+Piano|Teclas,Preto,Branco,Tocar,Cauda
+Flauta|Soprar,Furos,Sopro,Doce,Tubo
+Tambor|Bater,Som,Redondo,Ritmo,Baqueta
+Karaokê|Cantar,Letra,Tela,Microfone,Nota
+Show|Palco,Banda,Ingresso,Plateia,Cantor
+Dança|Música,Corpo,Passos,Par,Ritmo
+Rádio|Ouvir,Estação,Carro,Notícia,Aparelho
+Pandeiro|Samba,Mão,Redondo,Chocalho,Bater
+Canção de ninar|Dormir,Bebê,Mãe,Cantar,Berço
+Parabéns pra você|Aniversário,Bolo,Vela,Cantar,Palmas
+Banda|Grupo,Tocar,Músicos,Show,Integrantes
+Guitarra|Elétrica,Rock,Corda,Amplificador,Solo
+Sanfona|Forró,Fole,Nordeste,Abrir,Acordeão
+Assobio|Boca,Soprar,Som,Lábios,Passarinho
+Maestro|Orquestra,Vara,Reger,Concerto,Mão
+Caixa de som|Volume,Alto,Barulho,Música,Festa
+Trompete|Sopro,Metal,Dourado,Jazz,Soprar
+#2
+Refrão|Repetir,Música,Parte,Cantar,Grudar
+Playlist|Lista,Músicas,Aplicativo,Ouvir,Seleção
+Sertanejo|Dupla,Viola,Chapéu,Sofrência,Country
+Forró|Dança,Nordeste,Sanfona,Junina,Xote
+Funk|Baile,Dançar,Batida,Rio,MC
+Rock|Guitarra,Banda,Pesado,Roqueiro,Pedra
+Rap|Rima,Rápido,Batida,Hip-hop,Falar
+Ópera|Teatro,Voz,Soprano,Clássica,Agudo
+Orquestra|Maestro,Violino,Concerto,Instrumentos,Sinfonia
+DJ|Festa,Mixar,Balada,Disco,Fone
+Coral|Vozes,Igreja,Grupo,Cantar,Mar
+Violino|Arco,Corda,Orquestra,Ombro,Agudo
+Bis|Repetir,Show,Final,Pedir,Chocolate
+Playback|Dublar,Boca,Gravado,Fingir,Cantar
+Dupla sertaneja|Dois,Cantores,Irmãos,Viola,Parceiros
+Fã-clube|Admirar,Artista,Grupo,Seguir,Ídolo
+Turnê|Shows,Cidades,Viagem,Banda,Agenda
+Letra de música|Palavras,Cantar,Escrever,Verso,Decorar
+Cavaquinho|Samba,Pequeno,Corda,Pagode,Violão
+Triângulo|Forró,Metal,Bater,Três,Forma
+#3
+Desafinar|Voz,Errado,Cantar,Tom,Ruim
+Partitura|Notas,Papel,Ler,Músico,Pauta
+Metrônomo|Ritmo,Tempo,Bater,Marcar,Compasso
+Compositor|Criar,Música,Escrever,Autor,Letra
+Acústico|Som,Instrumento,Elétrico,Violão,Natural
+Melodia|Notas,Som,Música,Harmonia,Cantarolar
+Bossa nova|João,Tom,Violão,Ipanema,Calma
+Pagode|Samba,Roda,Grupo,Cavaquinho,Churrasco
+Axé|Bahia,Carnaval,Salvador,Dança,Energia
+Repertório|Lista,Músicas,Show,Artista,Conjunto
+Afinador|Corda,Instrumento,Tom,Ajustar,Nota
+Ensaio|Treinar,Antes,Banda,Show,Foto
+Autotune|Voz,Corrigir,Efeito,Afinar,Computador
+Serenata|Janela,Noite,Violão,Amor,Cantar
+Disco de ouro|Prêmio,Vendas,Artista,Parede,Sucesso
+Solfejo|Notas,Cantar,Dó,Ler,Treino
+Bumbo|Tambor,Grande,Pé,Grave,Bater
+Clipe|Vídeo,Música,Artista,Gravar,Papel
+Falsete|Voz,Agudo,Fino,Cantar,Falso
+Hit|Sucesso,Música,Tocar,Verão,Famosa

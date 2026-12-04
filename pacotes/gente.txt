@@ -1,0 +1,41 @@
+@nome Gente que faz
+@icone 🧑‍🎤
+@cor #b45309
+@desc Profissões do dia a dia e nomes que todo mundo conhece.
+@tipo temático
+@categoria profissoes
+#1
+Professor|Escola,Aula,Aluno,Ensinar,Quadro
+Padeiro|Pão,Forno,Padaria,Massa,Cedo
+Motorista|Dirigir,Carro,Ônibus,Volante,Carteira
+Pintor|Tinta,Pincel,Parede,Quadro,Cor
+Agricultor|Plantar,Roça,Colheita,Terra,Fazenda
+Veterinário|Animal,Bicho,Médico,Cachorro,Clínica
+Gisele Bündchen|Modelo,Passarela,Moda,Gaúcha,Desfile|famosos
+Silvio Santos|SBT,Domingo,Auditório,Dinheiro,Apresentador|famosos
+Anitta|Cantora,Funk,Pop,Rio,Envolver|famosos
+Ronaldinho Gaúcho|Sorriso,Drible,Barcelona,Bola,Dentes|famosos
+Mauricio de Sousa|Mônica,Gibi,Desenhista,Quadrinhos,Cebolinha|famosos
+Roberto Carlos|Rei,Cantor,Natal,Rosas,Especial|famosos
+#2
+Eletricista|Luz,Fio,Choque,Tomada,Energia
+Costureira|Roupa,Agulha,Linha,Máquina,Tecido
+Arquiteto|Planta,Casa,Projeto,Prédio,Desenho
+Jornalista|Notícia,Jornal,Reportagem,Entrevista,Repórter
+Piloto de avião|Voar,Cabine,Aeroporto,Comandante,Céu
+Encanador|Cano,Água,Vazamento,Pia,Consertar
+Ivete Sangalo|Bahia,Cantora,Axé,Carnaval,Trio|famosos
+Machado de Assis|Escritor,Livro,Capitu,Literatura,Casmurro|famosos
+Michael Jackson|Pop,Dança,Luva,Thriller,Cantor|famosos
+Albert Einstein|Cientista,Física,Língua,Gênio,Relatividade|famosos
+Frida Kahlo|Pintora,México,Sobrancelha,Flores,Quadro|famosos
+Charlie Chaplin|Bigode,Mudo,Cinema,Chapéu,Comédia|famosos
+#3
+Tradutor|Idioma,Língua,Texto,Inglês,Converter
+Meteorologista|Tempo,Chuva,Previsão,Clima,Televisão
+Sommelier|Vinho,Provar,Restaurante,Taça,Garrafa
+Perito|Crime,Prova,Polícia,Analisar,Investigar
+Tarsila do Amaral|Pintora,Abaporu,Modernismo,Quadro,Arte|famosos
+Carmen Miranda|Frutas,Chapéu,Cantora,Hollywood,Pequena|famosos
+Oscar Niemeyer|Arquiteto,Brasília,Curvas,Prédio,Concreto|famosos
+Paulo Freire|Educador,Alfabetização,Escola,Pedagogia,Livro|famosos

@@ -1,0 +1,69 @@
+@nome Anos 80 e 90
+@icone 📼
+@cor #0e7490
+@desc Nostalgia dos anos 80 e 90.
+@tipo comemorativo
+@categoria objetos
+#1
+Orelhão|Telefone,Rua,Ficha,Ligar,Público
+Pião|Girar,Corda,Brinquedo,Madeira,Rodar
+Bambolê|Cintura,Girar,Aro,Rebolar,Brinquedo
+Bolinha de gude|Vidro,Jogar,Redonda,Chão,Buraco
+Amarelinha|Pular,Giz,Céu,Números,Chão|variedades
+Pipa|Voar,Linha,Vento,Papel,Céu
+Ioiô|Corda,Subir,Descer,Dedo,Brinquedo
+Elástico|Pular,Pernas,Brincadeira,Esticar,Corda
+Carta de papel|Escrever,Correio,Selo,Envelope,Enviar
+Chaves|Barril,Vila,Quico,Chiquinha,Madruga|personagens
+Chapolin|Herói,Vermelho,Marreta,Mexicano,Antenas|personagens
+Xuxa|Rainha,Baixinhos,Nave,Paquitas,Loira|famosos
+Álbum de figurinhas|Colar,Trocar,Pacote,Repetida,Completar
+Walkie-talkie|Rádio,Falar,Câmbio,Longe,Aparelho
+Patins|Rodas,Pé,Deslizar,Calçar,Equilíbrio
+Dominó|Peças,Pontos,Mesa,Derrubar,Fileira
+Peteca|Penas,Bater,Mão,Ar,Jogar
+Queimada|Bola,Acertar,Times,Escola,Pegar|variedades
+Máquina de escrever|Digitar,Papel,Teclas,Antiga,Texto
+Lancheira|Comida,Escola,Merenda,Levar,Criança
+#2
+Fita cassete|Música,Rebobinar,Caneta,Gravar,Rádio
+Disquete|Computador,Salvar,Arquivo,Quadrado,Antigo
+Videocassete|Fita,Filme,Gravar,Televisão,Rebobinar
+Locadora|Filme,Alugar,Devolver,Fita,Multa
+Tamagotchi|Bichinho,Virtual,Alimentar,Cuidar,Chaveiro|games
+Walkman|Fita,Fone,Música,Andar,Portátil
+Disco de vinil|Música,Agulha,Girar,Toca-discos,Preto
+Lista telefônica|Número,Nome,Livro,Amarela,Procurar
+Ficha telefônica|Orelhão,Moeda,Ligar,Metal,Antiga
+Discman|CD,Música,Fone,Portátil,Pilha
+Pogobol|Pular,Bola,Disco,Pés,Brinquedo|games
+Mola maluca|Escada,Descer,Brinquedo,Esticar,Colorida
+Cubo mágico|Cores,Girar,Lados,Montar,Quadrado|games
+Câmera analógica|Foto,Filme,Revelar,Rolo,Flash
+Telefone de disco|Girar,Número,Dedo,Fio,Ligar
+Polaroid|Foto,Instantânea,Revelar,Papel,Balançar
+Brick game|Tetris,Portátil,Pilha,Blocos,Tela|games
+Caderno de perguntas|Responder,Amigos,Escola,Nome,Segredo
+Programa de auditório|Plateia,Televisão,Domingo,Apresentador,Palmas|filmes
+Pager|Mensagem,Bipe,Recado,Cinto,Número
+#3
+Conexão discada|Internet,Telefone,Barulho,Lenta,Linha
+Papel de carta|Coleção,Escrever,Cheiro,Trocar,Menina
+Mimeógrafo|Cópia,Prova,Álcool,Escola,Roxo
+Antena com palha de aço|Televisão,Sinal,Imagem,Bombril,Canal
+Retroprojetor|Aula,Transparência,Luz,Parede,Professor
+Enciclopédia|Livro,Pesquisa,Volume,Coleção,Saber
+Fax|Papel,Enviar,Telefone,Documento,Máquina
+Secretária eletrônica|Recado,Telefone,Bipe,Gravar,Atender
+Plano Real|Dinheiro,Moeda,Inflação,Cruzeiro,Economia|variedades
+Rebobinar|Fita,Voltar,Locadora,Filme,Caneta
+Hiperinflação|Preço,Subir,Mercado,Dinheiro,Economia|variedades
+Monóculo de foto|Chaveiro,Olhar,Luz,Lembrança,Pequeno
+Gravar do rádio|Fita,Música,Locutor,Esperar,Apertar
+Cheque|Banco,Assinar,Papel,Pagar,Dinheiro
+Papel carbono|Cópia,Escrever,Preto,Folha,Embaixo
+Tubo da televisão|Antiga,Pesada,Tela,Grossa,Imagem
+Cartão-postal|Viagem,Correio,Foto,Enviar,Lembrança
+Boletim|Nota,Escola,Pais,Matéria,Vermelha
+Matinê|Tarde,Baile,Cinema,Festa,Sessão|filmes
+Jingle|Música,Propaganda,Comercial,Grudar,Marca|musicas

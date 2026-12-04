@@ -1,0 +1,67 @@
+@nome Desafio Extremo
+@icone 🌶️
+@cor #1f1147
+@desc Palavras abstratas. Sempre nível difícil.
+@tipo especial
+@categoria variedades
+#3
+Liberdade|Livre,Preso,Direito,Escolha,Pássaro
+Tempo|Relógio,Hora,Passar,Clima,Dinheiro
+Nada|Vazio,Zero,Tudo,Coisa,Nenhum
+Ideia|Pensar,Cabeça,Lâmpada,Criar,Plano
+Futuro|Amanhã,Depois,Passado,Presente,Prever
+Verdade|Mentira,Real,Falar,Fato,Sincero
+Memória|Lembrar,Esquecer,Cabeça,Passado,Computador
+Infinito|Fim,Sempre,Número,Universo,Oito
+Equilíbrio|Cair,Balança,Corda,Meio,Estável
+Rotina|Dia,Sempre,Repetir,Hábito,Igual
+Esperança|Aguardar,Fé,Verde,Acreditar,Última
+Bom senso|Razão,Juízo,Lógico,Noção,Pensar
+Ansiedade|Nervoso,Esperar,Preocupação,Coração,Futuro
+Criatividade|Criar,Ideia,Arte,Imaginar,Inventar
+Perspectiva|Ponto,Vista,Ângulo,Opinião,Desenho
+Probabilidade|Chance,Matemática,Sorte,Porcentagem,Dado
+Justiça|Lei,Juiz,Certo,Balança,Tribunal
+Cultura|Povo,Costume,Arte,Tradição,Plantar
+Empatia|Outro,Lugar,Sentir,Entender,Compreender
+Destino|Futuro,Viagem,Sina,Escrito,Chegar
+Identidade|Documento,Quem,RG,Pessoa,Nome
+Aparência|Beleza,Parecer,Visual,Olhar,Enganar
+Limite|Fim,Máximo,Passar,Linha,Cartão
+Oportunidade|Chance,Aproveitar,Momento,Porta,Perder
+Consciência|Mente,Peso,Culpa,Saber,Acordado
+Exagero|Muito,Demais,Aumentar,Drama,Excesso
+Dilema|Escolha,Dúvida,Duas,Decidir,Difícil
+Ironia|Contrário,Sarcasmo,Deboche,Falar,Piada
+Paradoxo|Contradição,Lógica,Oposto,Confuso,Sentido
+Utopia|Perfeito,Sonho,Impossível,Mundo,Ideal
+Vácuo|Vazio,Ar,Espaço,Embalagem,Silêncio
+Metáfora|Comparação,Figura,Linguagem,Sentido,Poesia
+Inércia|Parado,Movimento,Física,Corpo,Força
+Burocracia|Papel,Fila,Documento,Carimbo,Demora
+Altruísmo|Ajudar,Outro,Generoso,Egoísmo,Doar
+Hipótese|Supor,Talvez,Ciência,Teoria,Testar
+Sinônimo|Palavra,Mesmo,Significado,Igual,Antônimo
+Miragem|Deserto,Ilusão,Água,Ver,Calor
+Sotaque|Falar,Região,Jeito,Pronúncia,Voz
+Reflexo|Espelho,Rápido,Imagem,Reação,Médico
+Penumbra|Escuro,Luz,Sombra,Meio,Pouco
+Sincronia|Junto,Tempo,Igual,Dança,Ritmo
+Jargão|Palavra,Profissão,Gíria,Grupo,Termo
+Alusão|Referência,Citar,Mencionar,Indireta,Lembrar
+Entropia|Desordem,Física,Caos,Energia,Bagunça
+Anonimato|Nome,Escondido,Secreto,Identidade,Desconhecido
+Soberania|País,Poder,Independência,Governo,Autoridade
+Legado|Deixar,Herança,História,Morte,Memória
+Contexto|Situação,Texto,Entender,Frase,Em volta
+Procrastinar|Adiar,Depois,Amanhã,Enrolar,Tarefa
+Resiliência|Superar,Força,Voltar,Difícil,Adaptar
+Pleonasmo|Repetir,Subir,Redundância,Palavra,Português
+Escambo|Troca,Dinheiro,Antigo,Produto,Comércio
+Quarentena|Isolar,Pandemia,Dias,Doença,Casa
+Álibi|Crime,Prova,Suspeito,Onde,Inocente
+Pseudônimo|Nome,Falso,Autor,Apelido,Escritor
+Superstição|Azar,Sorte,Gato,Escada,Crença
+Etiqueta|Roupa,Modos,Preço,Educação,Colar
+Intervenção|Entrar,Meio,Agir,Cirurgia,Parar
+Imprevisto|Surpresa,Planejar,Acontecer,Esperar,Problema

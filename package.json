@@ -1,0 +1,1 @@
+{ "name": "desenrola", "private": true, "scripts": { "build": "python3 montar.py", "test": "node --test testes/regras.test.js" } }

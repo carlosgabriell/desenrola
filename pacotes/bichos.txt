@@ -1,0 +1,69 @@
+@nome Bichos
+@icone 🐾
+@cor #15803d
+@desc Do quintal ao fundo do mar.
+@tipo temático
+@categoria animais
+#1
+Girafa|Pescoço,Alta,Manchas,África,Língua
+Elefante|Tromba,Grande,Cinza,Orelha,Marfim
+Leão|Juba,Rei,Selva,Rugir,Felino
+Gato|Miar,Bigode,Rato,Felino,Ronronar
+Macaco|Banana,Árvore,Galho,Pular,Selva
+Pinguim|Gelo,Ave,Preto,Branco,Antártida
+Abelha|Mel,Colmeia,Ferrão,Voar,Inseto
+Jacaré|Réptil,Boca,Rio,Dente,Pântano
+Tartaruga|Casco,Lenta,Mar,Devagar,Ovo
+Cobra|Veneno,Rastejar,Réptil,Picada,Língua
+Coruja|Noite,Ave,Olhos,Sábia,Pio
+Canguru|Austrália,Pular,Bolsa,Filhote,Boxe
+Tubarão|Mar,Dente,Barbatana,Peixe,Perigoso
+Baleia|Mar,Grande,Mamífero,Oceano,Esguicho
+Vaca|Leite,Mugir,Fazenda,Boi,Pasto
+Porco|Lama,Rosa,Focinho,Chiqueiro,Bacon
+Sapo|Pular,Lagoa,Coaxar,Verde,Príncipe
+Zebra|Listras,Preto,Branco,Cavalo,África
+Coelho|Cenoura,Orelha,Páscoa,Pular,Toca
+Formiga|Pequena,Inseto,Açúcar,Trabalho,Fila
+#2
+Camaleão|Cor,Mudar,Réptil,Língua,Disfarce
+Morcego|Noite,Caverna,Voar,Sangue,Cabeça para baixo
+Polvo|Tentáculos,Oito,Mar,Tinta,Braços
+Pavão|Penas,Cauda,Colorido,Ave,Vaidoso
+Tamanduá|Formiga,Focinho,Língua,Abraço,Bandeira
+Capivara|Roedor,Grande,Rio,Calma,Grama
+Tucano|Bico,Ave,Colorido,Floresta,Grande
+Bicho-preguiça|Lento,Árvore,Dormir,Pendurado,Unhas
+Cavalo-marinho|Mar,Pequeno,Macho,Grávido,Peixe
+Urso panda|Bambu,China,Preto,Branco,Fofo
+Gambá|Cheiro,Fedor,Noite,Rabo,Mau
+Esquilo|Noz,Árvore,Cauda,Roedor,Bochecha
+Pica-pau|Madeira,Bico,Árvore,Desenho,Furar
+Golfinho|Mar,Inteligente,Saltar,Mamífero,Simpático
+Hipopótamo|Rio,Gordo,Boca,África,Água
+Lagarta|Borboleta,Folha,Verde,Casulo,Rastejar
+Avestruz|Ave,Correr,Ovo,Cabeça,Voar
+Onça-pintada|Manchas,Felino,Brasil,Floresta,Feroz
+Caranguejo|Mangue,Pinça,Lado,Praia,Casca
+Porco-espinho|Espinhos,Furar,Roedor,Proteger,Bola
+#3
+Ornitorrinco|Bico,Ovo,Mamífero,Austrália,Pato
+Suricato|Em pé,Grupo,Deserto,Vigiar,Timão
+Axolote|México,Água,Rosa,Salamandra,Regenerar
+Lêmure|Madagascar,Rabo,Listrado,Olhos,Macaco
+Narval|Baleia,Chifre,Ártico,Dente,Unicórnio
+Joaninha|Vermelha,Bolinhas,Inseto,Pequena,Sorte
+Vaga-lume|Luz,Noite,Inseto,Piscar,Brilhar
+Louva-a-deus|Inseto,Verde,Rezar,Patas,Fêmea
+Água-viva|Mar,Queimar,Gelatina,Transparente,Praia
+Estrela-do-mar|Cinco,Pontas,Praia,Fundo,Braços
+Lontra|Rio,Nadar,Mãos,Fofa,Peixe
+Urubu|Preto,Carniça,Ave,Lixo,Voar
+Arara-azul|Ave,Pantanal,Colorida,Bico,Extinção
+Rinoceronte|Chifre,Grande,África,Cinza,Pesado
+Cupim|Madeira,Comer,Inseto,Móvel,Praga
+Minhoca|Terra,Isca,Pescar,Comprida,Solo
+Gavião|Ave,Caça,Garras,Águia,Voar
+Peixe-boi|Rio,Gordo,Mamífero,Amazônia,Manso
+Lagartixa|Parede,Rabo,Mosquito,Teto,Réptil
+Dromedário|Deserto,Corcova,Camelo,Areia,Uma

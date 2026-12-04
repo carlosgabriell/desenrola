@@ -1,0 +1,69 @@
+@nome Comidas
+@icone 🍔
+@cor #c2410c
+@desc De dar água na boca.
+@tipo temático
+@categoria comidas
+#1
+Pizza|Queijo,Massa,Fatia,Itália,Forno
+Pipoca|Milho,Cinema,Panela,Estourar,Salgada
+Chocolate|Cacau,Doce,Páscoa,Marrom,Barra
+Banana|Fruta,Macaco,Casca,Amarela,Cacho
+Melancia|Fruta,Verde,Vermelha,Semente,Grande
+Brigadeiro|Chocolate,Doce,Festa,Granulado,Leite condensado
+Hambúrguer|Pão,Carne,Lanche,Queijo,Lanchonete
+Leite|Vaca,Branco,Beber,Café,Queijo
+Ovo|Galinha,Clara,Gema,Fritar,Casca
+Arroz|Feijão,Branco,Grão,Panela,Almoço
+Bolo|Forno,Farinha,Festa,Doce,Fatia
+Morango|Fruta,Vermelho,Sementes,Chantili,Pequeno
+Macarrão|Massa,Molho,Itália,Garfo,Espaguete
+Batata frita|Óleo,Palito,Sal,Lanche,Crocante
+Cachorro-quente|Salsicha,Pão,Molho,Lanche,Mostarda
+Suco|Fruta,Beber,Copo,Laranja,Natural
+Queijo|Leite,Amarelo,Rato,Minas,Fatia
+Pão|Padaria,Manhã,Farinha,Manteiga,Francês
+Uva|Fruta,Cacho,Vinho,Roxa,Passa
+Pirulito|Doce,Palito,Chupar,Criança,Colorido
+#2
+Feijoada|Feijão,Porco,Panela,Preto,Sábado
+Churrasco|Carne,Carvão,Espeto,Domingo,Grelha
+Coxinha|Frango,Salgado,Festa,Massa,Frita
+Pão de queijo|Minas,Polvilho,Bolinha,Café,Forno
+Açaí|Roxo,Tigela,Norte,Granola,Gelado
+Tapioca|Goma,Mandioca,Recheio,Nordeste,Frigideira
+Lasanha|Camadas,Massa,Queijo,Forno,Molho
+Sushi|Japão,Arroz,Peixe,Hashi,Alga
+Pudim|Leite condensado,Calda,Sobremesa,Furo,Forma
+Pastel|Feira,Frito,Recheio,Massa,Caldo
+Farofa|Farinha,Mandioca,Churrasco,Manteiga,Acompanhar
+Panetone|Natal,Frutas,Passas,Dezembro,Massa
+Pamonha|Milho,Palha,Junina,Doce,Verde
+Paçoca|Amendoim,Doce,Junina,Farelo,Rolha
+Estrogonofe|Creme,Frango,Batata palha,Molho,Carne
+Maracujá|Fruta,Azedo,Calmante,Semente,Suco
+Abacate|Verde,Caroço,Vitamina,Fruta,Guacamole
+Cuscuz|Milho,Nordeste,Vapor,Café,Flocos
+Quindim|Ovo,Coco,Amarelo,Doce,Brilhante
+Caldo de cana|Garapa,Feira,Moer,Doce,Pastel
+#3
+Moqueca|Peixe,Dendê,Bahia,Panela,Capixaba
+Acarajé|Bahia,Dendê,Feijão,Baiana,Vatapá
+Pequi|Goiás,Espinho,Amarelo,Roer,Cerrado
+Tacacá|Pará,Tucupi,Jambu,Cuia,Camarão
+Jabuticaba|Preta,Árvore,Tronco,Bolinha,Fruta
+Rapadura|Cana,Doce,Duro,Açúcar,Nordeste
+Baião de dois|Arroz,Feijão,Ceará,Queijo,Música
+Chimarrão|Erva,Gaúcho,Cuia,Quente,Bomba
+Vatapá|Bahia,Camarão,Creme,Pão,Dendê
+Canjica|Milho,Branco,Junina,Leite,Doce
+Cocada|Coco,Doce,Açúcar,Branca,Tabuleiro
+Torresmo|Porco,Frito,Gordura,Crocante,Pele
+Fermento|Crescer,Massa,Bolo,Pó,Pão
+Tempero|Sal,Sabor,Comida,Alho,Cozinhar
+Sobremesa|Doce,Depois,Almoço,Final,Pudim
+Marmita|Pote,Trabalho,Almoço,Levar,Comida
+Rodízio|Pizza,Garçom,Vontade,Carne,Preço
+Cardápio|Restaurante,Menu,Prato,Escolher,Pedido
+Banho-maria|Água,Quente,Panela,Cozinhar,Mulher
+Pimenta|Arder,Picante,Boca,Vermelha,Molho

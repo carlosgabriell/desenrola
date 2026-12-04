@@ -1,0 +1,209 @@
+@nome Clássico
+@icone 💬
+@cor #7c3aed
+@desc Um pouco de tudo: o baralho principal.
+@tipo base
+@categoria variedades
+#1
+Abacaxi|Fruta,Coroa,Casca,Amarelo,Azedo|comidas
+Geladeira|Frio,Cozinha,Comida,Porta,Gelo|objetos
+Guarda-chuva|Água,Molhar,Abrir,Tempo,Sombrinha|objetos
+Bicicleta|Pedal,Roda,Andar,Guidão,Duas|esportes
+Aniversário|Bolo,Festa,Vela,Parabéns,Idade
+Travesseiro|Cama,Cabeça,Dormir,Fronha,Macio|objetos
+Semáforo|Verde,Vermelho,Trânsito,Carro,Sinal|objetos
+Sorvete|Gelado,Casquinha,Calor,Sabor,Picolé|comidas
+Espelho|Reflexo,Vidro,Imagem,Olhar,Banheiro|objetos
+Avião|Voar,Aeroporto,Piloto,Asa,Céu
+Relógio|Hora,Tempo,Ponteiro,Pulso,Minuto|objetos
+Palhaço|Circo,Nariz,Engraçado,Rir,Maquiagem|profissoes
+Óculos|Olhos,Ver,Lente,Grau,Rosto|objetos
+Natal|Dezembro,Presente,Árvore,Noel,Ceia
+Piscina|Nadar,Água,Mergulho,Cloro,Clube|lugares
+Escola|Aluno,Professor,Aula,Estudar,Sala|lugares
+Chuveiro|Banho,Água,Banheiro,Quente,Sabonete|objetos
+Lua|Noite,Céu,Cheia,Satélite,Sol|ciencia
+Sapato|Pé,Calçar,Cadarço,Meia,Andar|objetos
+Vassoura|Varrer,Chão,Limpar,Sujeira,Cabo|objetos
+Mochila|Costas,Escola,Bolsa,Carregar,Viagem|objetos
+Elevador|Andar,Prédio,Subir,Descer,Escada|ciencia
+Sabonete|Banho,Espuma,Lavar,Cheiro,Mão|objetos
+Tesoura|Cortar,Papel,Lâmina,Cabelo,Ponta|objetos
+Cadeira|Sentar,Mesa,Perna,Encosto,Móvel|objetos
+Fogão|Cozinhar,Chama,Gás,Panela,Forno|objetos
+Dentista|Dente,Boca,Cárie,Consultório,Broca|profissoes
+Bombeiro|Fogo,Incêndio,Mangueira,Vermelho,Resgate|profissoes
+Médico|Hospital,Doença,Remédio,Consulta,Jaleco|profissoes
+Arco-íris|Cores,Chuva,Céu,Sol,Sete|ciencia
+Chave|Porta,Fechadura,Abrir,Trancar,Metal|objetos
+Boneco de neve|Frio,Cenoura,Inverno,Gelo,Branco
+Cachorro|Latir,Animal,Osso,Rabo,Amigo
+Telefone|Ligar,Número,Falar,Celular,Alô
+Janela|Vidro,Abrir,Cortina,Casa,Olhar
+Chuva|Água,Nuvem,Molhar,Pingo,Céu
+Sofá|Sala,Sentar,Televisão,Almofada,Deitar
+Livro|Ler,Página,História,Autor,Capa
+Balão|Festa,Ar,Encher,Voar,Estourar
+Cama|Dormir,Quarto,Colchão,Lençol,Deitar
+Escada|Degrau,Subir,Descer,Andar,Corrimão|objetos
+Panela|Cozinha,Fogão,Tampa,Cozinhar,Alça|objetos
+Garfo|Comer,Talher,Dentes,Faca,Prato|objetos
+Copo|Beber,Água,Vidro,Suco,Líquido|objetos
+Lápis|Escrever,Apontar,Borracha,Desenho,Grafite|objetos
+Meia|Pé,Sapato,Par,Vestir,Chulé|objetos
+Vela|Fogo,Cera,Bolo,Apagar,Luz|objetos
+Colher|Comer,Sopa,Talher,Garfo,Mexer|objetos
+Toalha|Banho,Secar,Mesa,Molhado,Pano|objetos
+Pijama|Dormir,Noite,Roupa,Cama,Vestir|objetos
+Carro|Rodas,Dirigir,Motor,Volante,Rua|objetos
+Boneca|Brinquedo,Menina,Brincar,Vestido,Bebê|objetos
+Televisão|Assistir,Canal,Tela,Controle,Programa|objetos
+Peixe|Nadar,Escama,Mar,Aquário,Água|animais
+Sol|Calor,Dia,Amarelo,Praia,Estrela|ciencia
+Árvore|Folha,Tronco,Galho,Planta,Sombra
+Presente|Aniversário,Natal,Embrulho,Ganhar,Surpresa
+Parque|Brincar,Balanço,Diversão,Gangorra,Grama|lugares
+Castelo|Rei,Princesa,Torre,Reino,Muralha|lugares
+Navio|Barco,Capitão,Grande,Porto,Oceano
+Trem|Trilho,Estação,Vagão,Apito,Maquinista
+Bebê|Chorar,Fralda,Pequeno,Mamadeira,Nascer
+Vovó|Mãe,Idosa,Neto,Carinho,Cabelo branco
+Colchão|Cama,Dormir,Mola,Macio,Quarto|objetos
+Sabão|Lavar,Roupa,Espuma,Limpar,Pó|objetos
+Escova de dente|Pasta,Boca,Limpar,Cerdas,Banheiro|objetos
+Boné|Cabeça,Aba,Sol,Chapéu,Usar|objetos
+Chuteira de salão|Quadra,Pé,Futsal,Calçado,Sola|esportes
+#2
+Biblioteca|Livro,Ler,Silêncio,Estante,Emprestar|lugares
+Astronauta|Espaço,Lua,Foguete,Nave,Capacete|profissoes
+Vulcão|Lava,Montanha,Erupção,Fogo,Quente|ciencia
+Controle remoto|Televisão,Canal,Botão,Pilha,Volume|objetos
+Montanha-russa|Parque,Trilho,Altura,Grito,Brinquedo
+Despertador|Acordar,Manhã,Alarme,Tocar,Dormir|objetos
+Quebra-cabeça|Peça,Montar,Encaixar,Jogo,Imagem|objetos
+Detetive|Pista,Crime,Mistério,Investigar,Lupa|profissoes
+Fotografia|Câmera,Imagem,Retrato,Celular,Álbum|objetos
+Casamento|Noiva,Igreja,Aliança,Festa,Vestido
+Carteiro|Carta,Correio,Entregar,Encomenda,Cachorro|profissoes
+Cinema|Filme,Pipoca,Tela,Ingresso,Escuro|lugares
+Mágico|Truque,Cartola,Coelho,Varinha,Ilusão|profissoes
+Farol|Luz,Navio,Mar,Torre,Costa|lugares
+Fazenda|Boi,Roça,Campo,Plantação,Sítio|lugares
+Fantasma|Assombrar,Lençol,Medo,Morto,Espírito|personagens
+Aquário|Peixe,Vidro,Água,Nadar,Signo|lugares
+Microfone|Voz,Cantar,Som,Falar,Palco|objetos
+Pescador|Peixe,Vara,Isca,Rio,Barco|profissoes
+Piquenique|Parque,Toalha,Cesta,Comida,Grama
+Capacete|Cabeça,Moto,Proteger,Segurança,Obra|objetos
+Robô|Máquina,Metal,Tecnologia,Programar,Futuro|ciencia
+Feriado|Folga,Trabalho,Descanso,Calendário,Viagem
+Foguete|Espaço,Lançar,Astronauta,Fogo,Nave|ciencia
+Bruxa|Vassoura,Feitiço,Magia,Caldeirão,Chapéu|personagens
+Praça|Banco,Árvore,Cidade,Pombo,Passear|lugares
+Cozinheiro|Comida,Chef,Restaurante,Panela,Receita|profissoes
+Mapa|Caminho,País,Mundo,Localização,Tesouro|objetos
+Sombra|Sol,Luz,Escuro,Árvore,Silhueta|ciencia
+Acampamento|Barraca,Fogueira,Mato,Dormir,Lanterna|lugares
+Engarrafamento|Trânsito,Carro,Parado,Fila,Buzina
+Mudança|Casa,Caminhão,Caixa,Móveis,Novo
+Salão de beleza|Cabelo,Unha,Cortar,Escova,Manicure|lugares
+Academia|Músculo,Treino,Peso,Malhar,Exercício|esportes
+Padaria|Pão,Café,Manhã,Forno,Comprar
+Aeroporto|Avião,Voo,Mala,Embarque,Viagem
+Reunião de família|Parentes,Almoço,Juntar,Tios,Domingo
+Faxina|Limpar,Casa,Vassoura,Sujeira,Sábado
+Fila do banco|Esperar,Dinheiro,Senha,Caixa,Demora
+Amigo secreto|Natal,Presente,Sortear,Revelar,Nome
+Passaporte|Viagem,País,Documento,Carimbo,Foto|objetos
+Cofre|Dinheiro,Guardar,Segredo,Banco,Trancar|objetos
+Bússola|Norte,Direção,Agulha,Mapa,Orientar|objetos
+Ventilador|Vento,Calor,Girar,Hélice,Ligar|objetos
+Aspirador|Pó,Limpar,Sujeira,Barulho,Sugar|objetos
+Boleto|Pagar,Banco,Código,Vencimento,Conta|objetos
+Hotel|Quarto,Viagem,Hospedar,Reserva,Diária|lugares
+Mercado|Comprar,Carrinho,Comida,Caixa,Preço|lugares
+Vacina|Injeção,Agulha,Doença,Gota,Proteger|ciencia
+Entrevista de emprego|Trabalho,Currículo,Vaga,Perguntas,Nervoso
+Lua de mel|Casamento,Viagem,Noivos,Casal,Hotel
+Formatura|Diploma,Faculdade,Beca,Festa,Concluir
+Salário|Dinheiro,Trabalho,Mês,Receber,Pagar
+Liquidação|Preço,Loja,Barato,Queima,Estoque
+Ressaca|Beber,Dor,Cabeça,Festa,Mar
+Vizinho|Casa,Lado,Morar,Barulho,Porta
+Cartão de crédito|Pagar,Banco,Fatura,Comprar,Maquininha
+Pesadelo|Sonho,Ruim,Dormir,Medo,Acordar
+Carona|Carro,Dedo,Levar,Estrada,Pedir
+Condomínio|Prédio,Síndico,Taxa,Morar,Reunião
+Gasolina|Carro,Posto,Combustível,Tanque,Litro
+Aposentadoria|Velho,Trabalho,Parar,INSS,Descanso
+Vestibular|Prova,Faculdade,Estudar,Passar,Redação
+Currículo|Emprego,Experiência,Vaga,Papel,Trabalho
+Mudança de escola|Aluno,Novo,Colegas,Matrícula,Transferir
+Fofoca|Contar,Segredo,Vizinha,Falar,Boato
+Promoção no trabalho|Cargo,Salário,Subir,Chefe,Emprego
+Chá de bebê|Grávida,Fralda,Festa,Nascer,Presente
+#3
+Saudade|Falta,Sentir,Distância,Lembrança,Longe
+Preguiça|Cansaço,Deitar,Vontade,Animal,Segunda
+Coincidência|Acaso,Mesmo,Sorte,Juntos,Destino
+Paciência|Esperar,Calma,Cartas,Tempo,Irritar
+Orgulho|Sentir,Peito,Vaidade,Filho,Soberba
+Silêncio|Barulho,Quieto,Som,Calar,Biblioteca
+Inveja|Querer,Outro,Ciúme,Olho,Cobiça
+Sorte|Azar,Trevo,Ganhar,Loteria,Ferradura
+Segredo|Contar,Esconder,Fofoca,Guardar,Cofre
+Herança|Morte,Dinheiro,Família,Testamento,Receber
+Eco|Som,Repetir,Caverna,Voz,Voltar|ciencia
+Gravidade|Cair,Peso,Newton,Maçã,Planeta|ciencia
+Democracia|Voto,Povo,Eleição,Governo,Liberdade
+Intuição|Sentir,Pressentimento,Palpite,Adivinhar,Mãe
+Nostalgia|Passado,Lembrar,Antigo,Infância,Falta
+Fuso horário|Hora,Viagem,País,Diferença,Relógio
+Soneca|Dormir,Cochilo,Tarde,Rápida,Sofá
+Gambiarra|Improviso,Consertar,Fio,Jeitinho,Fita
+Spoiler|Filme,Final,Contar,Série,Estragar
+Boato|Mentira,Fofoca,Espalhar,Ouvir,Notícia
+Pontualidade|Hora,Atraso,Relógio,Chegar,Britânica
+Teimosia|Insistir,Cabeça,Dura,Mudar,Opinião
+Curiosidade|Saber,Perguntar,Gato,Interesse,Descobrir
+Gratidão|Obrigado,Agradecer,Sentir,Reconhecer,Favor
+Vergonha|Rosto,Vermelho,Timidez,Mico,Esconder
+Distração|Atenção,Esquecer,Foco,Avoado,Celular
+Honestidade|Verdade,Mentira,Sincero,Roubar,Correto
+Imaginação|Criar,Sonhar,Mente,Fantasia,Criança
+Tradição|Costume,Antigo,Família,Cultura,Passar
+Coragem|Medo,Bravo,Herói,Enfrentar,Leão
+Estresse|Nervoso,Trabalho,Cansaço,Pressão,Relaxar
+Privacidade|Segredo,Pessoal,Invadir,Dados,Sozinho
+Reputação|Fama,Nome,Imagem,Opinião,Sujar
+Ambição|Querer,Mais,Sonho,Poder,Vencer
+Decepção|Esperar,Triste,Mágoa,Expectativa,Magoar
+Suspense|Medo,Esperar,Filme,Mistério,Tensão
+Solidariedade|Ajudar,Doar,Próximo,Campanha,União
+Lealdade|Fiel,Amigo,Confiança,Trair,Cachorro
+Sabedoria|Inteligência,Idoso,Conhecimento,Experiência,Coruja
+Charme|Atrair,Encanto,Elegante,Beleza,Sedução
+Pressa|Rápido,Correr,Atraso,Tempo,Devagar
+Desculpa|Perdão,Pedir,Errar,Justificar,Mentira
+Economia|Dinheiro,Poupar,País,Gastar,Juros
+Instinto|Natural,Animal,Agir,Pensar,Sobrevivência
+Gentileza|Educado,Favor,Bondade,Gesto,Obrigado
+Perseverança|Desistir,Insistir,Continuar,Força,Objetivo
+Humildade|Simples,Orgulho,Modesto,Arrogante,Reconhecer
+Generosidade|Dar,Dividir,Ajudar,Bondade,Egoísta
+Remorso|Culpa,Arrependimento,Erro,Peso,Consciência
+Euforia|Alegria,Animação,Muito,Empolgação,Festa
+Tédio|Chato,Nada,Fazer,Entediado,Bocejar
+Ousadia|Coragem,Atrevido,Arriscar,Medo,Audácia
+Cautela|Cuidado,Atenção,Risco,Prudente,Devagar
+Frustração|Decepção,Raiva,Conseguir,Tentar,Expectativa
+Alívio|Passar,Preocupação,Suspirar,Descanso,Susto
+Entusiasmo|Animado,Alegria,Vontade,Energia,Empolgado
+Admiração|Gostar,Respeito,Fã,Olhar,Inspirar
+Desconfiança|Suspeita,Acreditar,Dúvida,Mentira,Pé atrás
+Comodismo|Conforto,Mudar,Preguiça,Acomodado,Zona
+Cumplicidade|Parceria,Segredo,Junto,Olhar,Amigo
+Vaidade|Beleza,Espelho,Aparência,Arrumar,Orgulho
+Simpatia|Agradável,Sorriso,Gentil,Legal,Superstição
+Malícia|Maldade,Esperteza,Segunda intenção,Inocente,Duplo sentido
+Serenidade|Calma,Paz,Tranquilo,Nervoso,Sereno

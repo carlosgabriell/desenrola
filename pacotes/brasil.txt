@@ -1,0 +1,69 @@
+@nome Coisas do Brasil
+@icone 🌴
+@cor #047857
+@desc Festas, lugares, lendas e costumes.
+@tipo temático
+@categoria brasil
+#1
+Carnaval|Samba,Fantasia,Fevereiro,Desfile,Bloco
+Festa junina|Quadrilha,Fogueira,Junho,Caipira,Bandeirinha
+Praia lotada|Areia,Mar,Gente,Verão,Guarda-sol
+Chinelo|Pé,Dedo,Borracha,Calçar,Sandália
+Futebol de rua|Bola,Gol,Chinelo,Pelada,Asfalto
+Samba|Música,Dançar,Pandeiro,Carnaval,Escola
+Amazônia|Floresta,Rio,Árvore,Norte,Verde|lugares
+Bandeira do Brasil|Verde,Amarelo,Estrelas,Ordem,Progresso
+Saci-Pererê|Perna,Gorro,Cachimbo,Redemoinho,Folclore
+Curupira|Pés,Virados,Floresta,Cabelo,Folclore
+Rio de Janeiro|Cidade,Maravilhosa,Carioca,Praia,Redentor|lugares
+Pão de Açúcar|Bondinho,Morro,Rio,Doce,Padaria|lugares
+Quadrilha|Dança,Junina,Par,Caipira,Anarriê
+Rede de deitar|Balançar,Varanda,Dormir,Nordeste,Pendurar
+Feira|Fruta,Barraca,Verdura,Gritar,Pastel
+Novela|Televisão,Capítulo,Vilã,Atriz,Horário
+Vira-lata caramelo|Cachorro,Rua,Raça,Marrom,Latir
+São Paulo|Cidade,Paulista,Prédio,Garoa,Capital|lugares
+Fogueira|Fogo,Junina,Lenha,Pular,Noite
+Boto cor-de-rosa|Rio,Golfinho,Lenda,Amazônia,Homem
+#2
+Cataratas do Iguaçu|Água,Queda,Paraná,Argentina,Turismo|lugares
+Brasília|Capital,Planalto,Avião,Niemeyer,Distrito|lugares
+Frevo|Pernambuco,Sombrinha,Dança,Recife,Pular
+Capoeira|Luta,Berimbau,Roda,Dança,Bahia
+Berimbau|Corda,Cabaça,Capoeira,Instrumento,Arame
+Lençóis Maranhenses|Dunas,Areia,Lagoas,Nordeste,Cama|lugares
+Pantanal|Alagado,Jacaré,Tuiuiú,Mato Grosso,Onça|lugares
+Bumba meu boi|Festa,Maranhão,Dança,Animal,Fantasia
+Iemanjá|Mar,Rainha,Flores,Fevereiro,Branco
+Mula sem cabeça|Folclore,Fogo,Animal,Lenda,Noite
+Fila|Esperar,Banco,Atrás,Gente,Demora
+Jeitinho|Improviso,Brasileiro,Resolver,Esperto,Gambiarra|girias
+Réveillon|Ano,Branco,Fogos,Meia-noite,Ondas
+Sertão|Seco,Nordeste,Calor,Cacto,Chuva|lugares
+Trio elétrico|Caminhão,Som,Carnaval,Salvador,Cantor
+Pedro Álvares Cabral|Descobrir,1500,Português,Navio,Caravela|famosos
+Tiradentes|Inconfidência,Feriado,Dentista,Forca,Minas|famosos
+Santos Dumont|Avião,14-Bis,Voar,Inventor,Chapéu|famosos
+Ayrton Senna|Corrida,Fórmula 1,Piloto,Capacete,Domingo|famosos
+Mutirão|Juntos,Ajudar,Trabalho,Vizinhos,Grupo
+#3
+Literatura de cordel|Nordeste,Folheto,Rima,Barbante,Verso
+Maracatu|Pernambuco,Tambor,Dança,Cortejo,Rei
+Chapada Diamantina|Bahia,Trilha,Montanha,Cachoeira,Pedra|lugares
+Festival de Parintins|Boi,Amazonas,Garantido,Caprichoso,Festa
+Ouro Preto|Minas,Histórica,Igreja,Ladeira,Barroco|lugares
+Xaxado|Dança,Cangaço,Nordeste,Lampião,Chinelo
+Lampião|Cangaço,Maria Bonita,Sertão,Chapéu,Luz|famosos
+Carranca|Barco,Rio,Cara,Madeira,São Francisco
+Pororoca|Onda,Rio,Mar,Amazônia,Encontro
+Vitória-régia|Planta,Água,Folha,Redonda,Amazônia
+Ipê|Árvore,Flor,Amarelo,Roxo,Primavera
+Mandacaru|Cacto,Sertão,Espinho,Seco,Flor
+Jangada|Barco,Pescador,Vela,Madeira,Ceará
+Pau-brasil|Árvore,Nome,Vermelho,Madeira,Portugueses
+Fernando de Noronha|Ilha,Golfinho,Pernambuco,Mar,Turismo|lugares
+Cafuné|Carinho,Cabeça,Dedos,Cabelo,Dormir
+Dengo|Carinho,Manha,Mimo,Doença,Amor|girias
+Xodó|Preferido,Carinho,Amor,Queridinho,Apego|girias
+Muvuca|Bagunça,Gente,Multidão,Confusão,Aperto|girias
+Perrengue|Problema,Aperto,Difícil,Passar,Sufoco|girias

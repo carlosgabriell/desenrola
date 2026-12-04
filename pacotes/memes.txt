@@ -1,0 +1,39 @@
+@nome Memes e internet
+@icone 🤳
+@cor #9d174d
+@desc O vocabulário de quem vive no grupo da família e nas redes.
+@tipo especial
+@categoria memes
+#1
+Figurinha de zap|Mensagem,Grupo,Imagem,Enviar,Celular
+Grupo da família|Mensagem,Tia,Bom dia,Parentes,Zap
+Bom dia com flores|Imagem,Tia,Grupo,Mensagem,Manhã
+Corrente|Repassar,Mensagem,Azar,Enviar,Grupo
+Dancinha viral|Vídeo,Celular,Coreografia,Música,Gravar
+Filtro de cachorrinho|Foto,Orelha,Língua,Câmera,Rosto
+Áudio de cinco minutos|Mensagem,Longo,Ouvir,Acelerar,Voz
+Visto e não respondido|Mensagem,Azul,Ignorar,Ler,Resposta
+Live|Ao vivo,Transmissão,Assistir,Chat,Internet
+Seguidor|Rede,Perfil,Curtir,Conta,Número
+#2
+Influenciador|Seguidores,Rede,Publi,Vídeo,Famoso
+Cancelamento|Internet,Críticas,Polêmica,Boicote,Rede
+Textão|Escrever,Longo,Desabafo,Post,Ler
+Print|Tela,Foto,Salvar,Prova,Capturar
+Notícia falsa|Mentira,Fake,Compartilhar,Boato,Checar
+Hashtag|Jogo da velha,Símbolo,Post,Assunto,Marcar
+Viralizar|Famoso,Vídeo,Compartilhar,Rápido,Todos
+Unboxing|Caixa,Abrir,Produto,Vídeo,Novo
+Podcast|Áudio,Ouvir,Episódio,Conversa,Microfone
+Biscoiteiro|Atenção,Elogio,Foto,Curtida,Pedir
+#3
+Shippar|Casal,Torcer,Juntos,Namoro,Fã
+Stalkear|Perfil,Espiar,Fotos,Antigas,Rede
+Flopar|Fracasso,Poucas,Curtidas,Dar errado,Post
+Clickbait|Título,Isca,Clicar,Enganar,Notícia
+Thread|Fio,Sequência,Post,Contar,Responder
+React|Vídeo,Reagir,Assistir,Comentar,Canal
+Troll|Provocar,Zoar,Comentário,Irritar,Internet
+Engajamento|Curtida,Comentário,Alcance,Rede,Números
+Lacrar|Arrasar,Responder,Vencer,Fechar,Discussão
+Desafio da internet|Vídeo,Imitar,Marcar,Amigos,Viral

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="#8b3df0"/><stop offset="1" stop-color="#3f1585"/></radialGradient>
+<linearGradient id="am" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe46b"/><stop offset="1" stop-color="#ffb300"/></linearGradient>
+<clipPath id="q"><rect width="1024" height="1024"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<g transform="translate(512 470)" fill="#fff" opacity=".10"><polygon points="0,0 900.0,0.0 892.4,116.7"/><polygon points="0,0 831.5,344.4 779.8,449.3"/><polygon points="0,0 636.4,636.4 548.5,713.5"/><polygon points="0,0 344.4,831.5 233.7,869.1"/><polygon points="0,0 0.0,900.0 -116.7,892.4"/><polygon points="0,0 -344.4,831.5 -449.3,779.8"/><polygon points="0,0 -636.4,636.4 -713.5,548.5"/><polygon points="0,0 -831.5,344.4 -869.1,233.7"/><polygon points="0,0 -900.0,0.0 -892.4,-116.7"/><polygon points="0,0 -831.5,-344.4 -779.8,-449.3"/><polygon points="0,0 -636.4,-636.4 -548.5,-713.5"/><polygon points="0,0 -344.4,-831.5 -233.7,-869.1"/><polygon points="0,0 -0.0,-900.0 116.7,-892.4"/><polygon points="0,0 344.4,-831.5 449.3,-779.8"/><polygon points="0,0 636.4,-636.4 713.5,-548.5"/><polygon points="0,0 831.5,-344.4 869.1,-233.7"/></g>
+<circle cx="150" cy="170" r="46" fill="#19d3c5"/><circle cx="880" cy="230" r="28" fill="#ff2f6d"/><circle cx="905" cy="800" r="54" fill="#19d3c5"/><circle cx="130" cy="840" r="30" fill="#ff2f6d"/>
+<g font-family="Archivo Black" font-size="760" text-anchor="middle" stroke-linejoin="round">
+<text x="430" y="745" fill="#25104a" stroke="#25104a" stroke-width="44" transform="translate(26 30)">D</text>
+<text x="430" y="745" fill="#ff2f6d" stroke="#ff2f6d" stroke-width="44" transform="translate(14 16)">D</text>
+<text x="430" y="745" fill="#25104a" stroke="#25104a" stroke-width="44">D</text>
+<text x="430" y="745" fill="url(#am)" stroke="url(#am)" stroke-width="8">D</text>
+<g font-size="540"><text x="812" y="748" fill="#25104a" stroke="#25104a" stroke-width="40" transform="translate(14 16)">!</text>
+<text x="812" y="748" fill="#19d3c5" stroke="#25104a" stroke-width="40" paint-order="stroke">!</text></g>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+@nome Só mais uma fase
+@icone 🕹️
+@cor #1e40af
+@desc Termos e clássicos de quem joga.
+@tipo temático
+@categoria games
+#1
+Controle de videogame|Botão,Jogar,Mão,Console,Direcional
+Fase secreta|Escondida,Jogo,Nível,Descobrir,Passar
+Vida extra|Morrer,Ganhar,Cogumelo,Continuar,Coração
+Jogo de corrida|Carro,Pista,Velocidade,Volante,Chegada
+Fliperama|Ficha,Máquina,Arcade,Botão,Shopping
+Pontuação máxima|Recorde,Pontos,Maior,Placar,Bater
+Roblox|Blocos,Online,Criança,Boneco,Mundos
+Free Fire|Celular,Tiro,Ilha,Squad,Sobreviver
+Street Fighter|Luta,Ryu,Soco,Hadouken,Golpe
+Campo Minado|Bomba,Quadrado,Número,Bandeira,Computador
+#2
+Multiplayer|Jogadores,Online,Amigos,Junto,Vários
+Checkpoint|Salvar,Voltar,Ponto,Morrer,Continuar
+Console portátil|Mão,Bateria,Levar,Tela,Pequeno
+Modo história|Campanha,Sozinho,Enredo,Fase,Personagem
+Partida ranqueada|Posição,Subir,Competir,Online,Nível
+The Sims|Casa,Simular,Vida,Família,Construir
+Fortnite|Construir,Tiro,Dança,Online,Batalha
+Zelda|Link,Espada,Nintendo,Princesa,Aventura
+Jogo da cobrinha|Celular,Crescer,Comer,Antigo,Bater
+Missão secundária|Principal,Extra,Tarefa,Opcional,Recompensa

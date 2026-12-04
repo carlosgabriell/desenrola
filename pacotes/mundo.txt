@@ -1,0 +1,39 @@
+@nome Pelo mundo
+@icone 🧳
+@cor #0369a1
+@desc Países, estados, pontos turísticos e perrengues de viagem.
+@tipo temático
+@categoria lugares
+#1
+Japão|Sushi,Ásia,Tóquio,Oriente,Anime
+Egito|Pirâmide,Faraó,Múmia,Deserto,Nilo
+França|Paris,Torre,Europa,Croissant,Perfume
+Itália|Pizza,Roma,Macarrão,Bota,Europa
+Argentina|Tango,Vizinho,Messi,Buenos,Alfajor
+Bahia|Salvador,Axé,Acarajé,Nordeste,Pelourinho
+China|Muralha,Ásia,Panda,Pequim,Pauzinhos
+Ilha|Água,Mar,Cercada,Náufrago,Deserta
+Zoológico|Animais,Jaula,Visitar,Leão,Passeio
+Mala de viagem|Roupa,Rodinha,Arrumar,Aeroporto,Bagagem
+#2
+Estátua da Liberdade|Nova York,Tocha,Verde,França,Monumento
+Muralha da China|Grande,Longa,Pedra,Espaço,Proteger
+Torre de Pisa|Itália,Torta,Inclinada,Cair,Foto
+Minas Gerais|Queijo,Uai,Montanha,Trem,Belo Horizonte
+Amazonas|Rio,Floresta,Manaus,Norte,Maior
+Austrália|Canguru,Sydney,Oceania,Coala,Longe
+Antártida|Gelo,Frio,Pinguim,Sul,Continente
+Cruzeiro|Navio,Viagem,Mar,Férias,Cabine
+Rodoviária|Ônibus,Passagem,Viagem,Plataforma,Embarque
+Camping|Barraca,Natureza,Fogueira,Mato,Dormir
+#3
+Machu Picchu|Peru,Incas,Montanha,Ruínas,Lhama
+Coliseu|Roma,Gladiador,Arena,Itália,Antigo
+Taj Mahal|Índia,Branco,Palácio,Túmulo,Amor
+Veneza|Gôndola,Canal,Itália,Água,Máscara
+Jalapão|Tocantins,Dunas,Fervedouro,Capim,Dourado
+Transamazônica|Rodovia,Floresta,Norte,Estrada,Terra
+Fronteira|País,Limite,Divisa,Atravessar,Alfândega
+Mochilão|Viajar,Costas,Barato,Hostel,Aventura
+Alfândega|Aeroporto,Imposto,Mala,Fiscal,Fronteira
+Cartão de embarque|Avião,Passagem,Portão,Assento,Voo

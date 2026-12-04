@@ -1,0 +1,69 @@
+@nome Futebol
+@icone ⚽
+@cor #3f6212
+@desc Craques, regras e lances.
+@tipo temático
+@categoria esportes
+#1
+Gol|Bola,Rede,Marcar,Comemorar,Trave
+Goleiro|Defender,Luvas,Mão,Trave,Pegar
+Juiz|Apito,Cartão,Árbitro,Falta,Regra
+Bola|Redonda,Chutar,Campo,Couro,Jogar
+Chuteira|Pé,Trava,Calçado,Jogador,Cadarço
+Torcida|Arquibancada,Gritar,Estádio,Time,Cantar
+Estádio|Campo,Torcida,Maracanã,Arena,Jogo
+Pênalti|Marca,Cobrar,Área,Falta,Goleiro
+Cartão vermelho|Expulso,Juiz,Falta,Sair,Amarelo
+Apito|Juiz,Soprar,Som,Boca,Começar
+Pelé|Rei,Santos,Mil,Camisa,Brasil|famosos
+Escanteio|Canto,Bandeira,Cobrar,Área,Cruzar
+Técnico|Treinar,Time,Banco,Substituir,Professor
+Uniforme|Camisa,Short,Cor,Vestir,Número
+Trave|Gol,Bater,Poste,Chute,Bola
+Drible|Passar,Enganar,Adversário,Pé,Habilidade
+Troféu|Taça,Campeão,Prêmio,Ganhar,Levantar
+Figurinha da Copa|Álbum,Trocar,Colar,Pacote,Repetida
+Cabeçada|Testa,Bola,Pular,Alto,Gol
+Intervalo|Meio,Descanso,Tempo,Vestiário,Quinze
+#2
+Impedimento|Linha,Bandeirinha,Atacante,Posição,Zagueiro
+Gol contra|Próprio,Errar,Time,Azar,Marcar
+Prorrogação|Tempo,Empate,Extra,Decidir,Final
+Bandeirinha|Auxiliar,Lateral,Levantar,Juiz,Impedimento
+Artilheiro|Marcar,Mais,Atacante,Campeonato,Goleador
+Rebaixamento|Cair,Divisão,Último,Série,Tabela
+VAR|Vídeo,Revisar,Juiz,Cabine,Lance
+Gandula|Bola,Buscar,Devolver,Criança,Lateral
+Marta|Rainha,Jogadora,Seleção,Feminino,Melhor|famosos
+Neymar|Camisa dez,Santos,Cair,Atacante,Seleção|famosos
+Copa do Mundo|Seleção,Quatro anos,Taça,País,Hexa
+Barreira|Falta,Jogadores,Frente,Cobrança,Proteger
+Voleio|Chute,Ar,Primeira,Antes de cair,Gol
+Zagueiro|Defesa,Marcar,Atacante,Área,Beque
+Frango|Goleiro,Erro,Bola,Passar,Galinha
+Clássico|Rival,Jogo,Times,Dérbi,Tradição
+Mascote|Boneco,Time,Símbolo,Animação,Fantasia
+Narrador|Voz,Televisão,Rádio,Gritar,Comentar
+Hexacampeão|Seis,Título,Brasil,Copa,Sonho
+Lateral|Mão,Arremesso,Linha,Lado,Jogador
+#3
+Catimba|Enrolar,Tempo,Provocar,Malandragem,Irritar
+Retranca|Defesa,Fechado,Recuar,Atacar,Time
+Chapéu|Drible,Cabeça,Bola,Encobrir,Adversário
+Caneta|Drible,Pernas,Passar,Meio,Escrever
+Azarão|Surpresa,Resultado,Favorito,Fraco,Ganhar
+Janela de transferências|Contratar,Jogador,Mercado,Clube,Vender
+Gol de placa|Bonito,Golaço,Homenagem,Maracanã,Jogada
+Escalação|Time,Titular,Técnico,Nomes,Onze
+Acréscimos|Minutos,Final,Juiz,Placa,Tempo
+Peneira|Teste,Jovem,Clube,Selecionar,Base
+Mata-mata|Eliminatória,Perder,Sair,Fase,Final
+Pontos corridos|Tabela,Campeonato,Brasileirão,Somar,Turno
+Volante|Meio,Marcar,Posição,Defesa,Carro
+Contra-ataque|Rápido,Recuperar,Correr,Defesa,Gol
+Pedalada|Pernas,Drible,Bola,Passar,Bicicleta
+Cartola|Dirigente,Clube,Presidente,Chapéu,Mandar
+Lei da vantagem|Falta,Seguir,Juiz,Jogada,Parar
+Tira-teima|Replay,Dúvida,Televisão,Linha,Conferir
+Vestiário|Roupa,Trocar,Banho,Jogadores,Intervalo
+Freguês|Rival,Perder,Sempre,Cliente,Ganhar

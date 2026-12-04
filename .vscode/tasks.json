@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Montar (build)", "type": "shell", "command": "python3 montar.py", "group": { "kind": "build", "isDefault": true }, "problemMatcher": [] },
+    { "label": "Rodar testes", "type": "shell", "command": "node --test testes/regras.test.js", "group": "test", "problemMatcher": [] }
+  ]
+}

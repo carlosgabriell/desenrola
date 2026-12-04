@@ -1,0 +1,69 @@
+@nome Geek
+@icone 🎮
+@cor #1d4ed8
+@desc Heróis, jogos e tecnologia.
+@tipo temático
+@categoria games
+#1
+Videogame|Jogar,Controle,Console,Tela,Fase
+Super-herói|Poder,Capa,Salvar,Vilão,Quadrinhos|personagens
+Vilão|Mau,Herói,Plano,Inimigo,História|personagens
+Dragão|Fogo,Asas,Cuspir,Castelo,Lenda|personagens
+Celular|Telefone,Tela,Aplicativo,Ligar,Bateria|ciencia
+Internet|Rede,Wi-Fi,Site,Online,Navegar|memes
+Alienígena|Planeta,Disco,Verde,Espaço,Marte|personagens
+Espada a laser|Luz,Jedi,Guerra,Estrelas,Arma|filmes
+Computador|Teclado,Mouse,Tela,Programa,Notebook|ciencia
+Super Mario|Bigode,Encanador,Cogumelo,Nintendo,Pular|personagens
+Pikachu|Pokémon,Amarelo,Raio,Ash,Choque|personagens
+Homem-Aranha|Teia,Peter,Picada,Vermelho,Prédio|personagens
+Batman|Morcego,Gotham,Coringa,Preto,Robin|personagens
+Foto selfie|Câmera,Celular,Rosto,Tirar,Sorrir|memes
+Fone de ouvido|Música,Orelha,Som,Fio,Escutar|ciencia
+Youtuber|Vídeo,Canal,Inscrito,Gravar,Curtir|memes
+Senha|Secreta,Entrar,Conta,Código,Esquecer|ciencia
+Emoji|Carinha,Mensagem,Figura,Amarelo,Teclado|memes
+Hulk|Verde,Forte,Raiva,Gigante,Esmagar|personagens
+Minecraft|Blocos,Construir,Creeper,Quadrado,Minerar
+#2
+Realidade virtual|Óculos,Simular,Mundo,Imersão,Jogo|ciencia
+Inteligência artificial|Robô,Computador,Aprender,Máquina,Pensar|ciencia
+Cosplay|Fantasia,Personagem,Evento,Roupa,Anime|filmes
+Máquina do tempo|Passado,Futuro,Viajar,Voltar,Ano|ciencia
+Poder de voar|Céu,Asas,Herói,Alto,Avião
+Streaming|Filme,Série,Assinar,Online,Assistir|filmes
+Bluetooth|Sem fio,Conectar,Celular,Parear,Azul|ciencia
+Hacker|Invadir,Computador,Senha,Sistema,Capuz|ciencia
+Mangá|Japão,Quadrinhos,Ler,Anime,Desenho|filmes
+Thor|Martelo,Trovão,Raio,Loki,Nórdico|personagens
+Harry Potter|Bruxo,Varinha,Hogwarts,Cicatriz,Magia|personagens
+Tetris|Blocos,Encaixar,Linha,Cair,Peças
+Pac-Man|Fantasma,Comer,Amarelo,Labirinto,Bolinha
+Sonic|Azul,Rápido,Ouriço,Anéis,Sega|personagens
+Drone|Voar,Câmera,Controle,Hélice,Filmar|ciencia
+Meme|Engraçado,Internet,Imagem,Viral,Compartilhar|memes
+Zumbi|Morto,Cérebro,Morder,Apocalipse,Andar|personagens
+Mulher-Maravilha|Heroína,Laço,Amazona,Diana,Tiara|personagens
+Pen drive|Arquivo,Salvar,USB,Memória,Computador|ciencia
+Avatar de jogo|Personagem,Representar,Escolher,Perfil,Boneco
+#3
+Algoritmo|Computador,Passos,Programa,Rede social,Cálculo|ciencia
+Metaverso|Virtual,Mundo,Óculos,Digital,Avatar|ciencia
+Easter egg|Escondido,Surpresa,Páscoa,Filme,Referência|filmes
+Multiverso|Universo,Paralelo,Realidade,Vários,Herói|filmes
+Criptomoeda|Bitcoin,Dinheiro,Digital,Investir,Carteira|ciencia
+Código de barras|Preço,Mercado,Linhas,Leitor,Produto|ciencia
+Tutorial|Ensinar,Vídeo,Passo,Aprender,Como
+Atualização|Novo,Versão,Instalar,Sistema,Baixar|ciencia
+Download|Baixar,Arquivo,Internet,Salvar,Upload|ciencia
+Cibersegurança|Proteger,Hacker,Vírus,Dados,Senha|ciencia
+Buraco negro|Espaço,Luz,Engolir,Gravidade,Galáxia|ciencia
+Ficção científica|Futuro,Nave,Filme,Espaço,Imaginar|filmes
+Nuvem de dados|Armazenar,Internet,Arquivo,Céu,Online|ciencia
+Modo avião|Celular,Desligar,Sinal,Voo,Rede|ciencia
+Fandom|Fã,Grupo,Série,Comunidade,Gostar|memes
+Teletransporte|Sumir,Aparecer,Lugar,Rápido,Viagem|ciencia
+Pixel|Imagem,Quadrado,Tela,Ponto,Resolução|ciencia
+Chefão final|Jogo,Último,Difícil,Vencer,Fase
+Bug|Erro,Falha,Programa,Inseto,Travar
+Robótica|Máquina,Montar,Tecnologia,Programar,Peça|ciencia
