@@ -2,11 +2,12 @@
 import sys, os, re
 from playwright.sync_api import sync_playwright
 from pathlib import Path
-URL='file://'+os.path.abspath('site/index.html')
+URL='file://'+os.path.abspath('index.html')
 Path('testes/capturas').mkdir(parents=True, exist_ok=True)
 ok=[];bad=[]
 def check(n,c,extra=''):
     (ok if c else bad).append(n); print(('OK   ' if c else 'FALHA'),n,extra)
+check('raiz e site usam o mesmo build',open('index.html','rb').read()==open('site/index.html','rb').read())
 with sync_playwright() as p:
     b=p.chromium.launch()
     def nova(reduce='no-preference',vp=(390,844)):
@@ -85,7 +86,9 @@ with sync_playwright() as p:
         for t in ['inicio','tutorial','ranking','historico','conquistas','ajustes']:
             if t!='inicio': clica(pg,'tela',t); pg.wait_for_timeout(150)
             if overflow(pg)>0: check(f'{nome}/{t}: sem rolagem horizontal',False,str(overflow(pg)))
-            if t=='inicio': check(f'{nome}: início sem rolagem vertical',vertical_overflow(pg)<=0,str(vertical_overflow(pg)))
+            if t=='inicio':
+                pg.wait_for_timeout(220)
+                check(f'{nome}: início sem rolagem vertical',vertical_overflow(pg)<=0,str(vertical_overflow(pg)))
             if t!='inicio': pg.evaluate('window.scrollTo(0,0)'); clica(pg,'inicio') if pg.locator('[data-do=inicio]').count() else pg.reload()
             if t!='inicio': pg.wait_for_selector('[data-do=local]')
         check(f'{nome}: telas sem rolagem horizontal e sem erro',not errs,str(errs[:2]))

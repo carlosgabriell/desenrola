@@ -4,7 +4,7 @@ Sem framework: HTML/CSS/JS puro. Precisa só de **Node 18+** (testes) e **Python
 
 ## Primeiros passos
 1. Abra a pasta no VS Code (`Arquivo > Abrir Pasta`) e aceite as extensões recomendadas (Live Server).
-2. `Ctrl+Shift+B` (ou `npm run build`) monta tudo em `site/` e `previa/desenrola.html`.
+2. `Ctrl+Shift+B` (ou `npm run build`) monta tudo em `site/`, sincroniza os arquivos publicáveis na raiz e gera `previa/desenrola.html`.
 3. Botão direito em `site/index.html` > **Open with Live Server**. Para testar várias abas na mesma máquina: `index.html?teste=1`.
 4. `npm test` roda os testes das regras (`testes/regras.test.js`).
 

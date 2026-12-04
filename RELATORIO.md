@@ -69,5 +69,6 @@ Cobertura final:
 - Corrigido o rótulo acessível oculto que acrescentava 1 px à altura do documento e acionava rolagem na tela inicial.
 - Início agora centraliza melhor os elementos, reduz espaçamentos em telas baixas e usa composição lado a lado em paisagem.
 - Cronômetro exibe a unidade em segundos.
-- E2E inclui dados longos no ranking e viewport móvel baixo; última execução: 23 testes de regras e 55 verificações E2E aprovados.
+- O build sincroniza os arquivos da raiz (GitHub Pages) com `site/`; o E2E abre a página da raiz.
+- E2E inclui dados longos no ranking e viewport móvel baixo; última execução: 23 testes de regras e 56 verificações E2E aprovados.
 - Captura adicional em `testes/capturas/inicio-celular-baixo.png`.

@@ -38,4 +38,7 @@ self.addEventListener('fetch',e=>{{const u=new URL(e.request.url);if(e.request.m
  e.respondWith(fetch(e.request).then(r=>{{if(r.ok){{const c=r.clone();caches.open(V).then(x=>x.put(e.request,c));}}return r;}}).catch(()=>caches.match(e.request,{{ignoreSearch:true}})));}});
 ''')
 shutil.copy('LEIA-ME.txt','site/LEIA-ME.txt') if os.path.exists('LEIA-ME.txt') else None
+for f in os.listdir('site'):
+    path=os.path.join('site',f)
+    if os.path.isfile(path): shutil.copy(path,f)
 print('previa',os.path.getsize('previa/desenrola.html')//1024,'KB')
