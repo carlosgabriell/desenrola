@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>DESENROLA!</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap">
 <style>
@@ -114,7 +119,8 @@ summary small{font:600 13px var(--texto);color:var(--suave);order:3;width:100%}
 .relogio-linha{display:flex;justify-content:center;align-items:center;gap:18px}
 .relogio{--c:var(--turq);position:relative;width:104px;height:104px;flex:none;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--c) calc(var(--p,1)*1turn),#1b083c99 0);border:4px solid var(--tinta)}
 .relogio b{width:76px;height:76px;border-radius:50%;background:#fff;color:var(--tinta);display:grid;place-items:center;font:700 38px var(--titulo);font-variant-numeric:tabular-nums}
-.relogio small{position:absolute;bottom:12px;font:800 8px/1 var(--texto);color:var(--suave);text-transform:uppercase;letter-spacing:.04em}
+.relogio small{position:absolute;bottom:23px;font:800 8px/1 var(--texto);color:var(--suave);text-transform:uppercase;letter-spacing:.04em}
+.relogio b{transform:translateY(-6px)}
 .relogio.fim{--c:var(--pitanga);box-shadow:0 0 0 5px var(--manga);animation:bate 1s infinite}.relogio.fim b{color:var(--pitanga-esc);font-size:46px}
 .relogio.critico{box-shadow:0 0 0 8px var(--manga),0 0 28px 12px #ff2f6d}.relogio.critico b{background:var(--pitanga-esc);color:#fff;font-size:52px}
 .relogio.critico small{color:#fff}
@@ -193,12 +199,35 @@ progress{width:100%;height:12px;accent-color:var(--uva)}
   #app{max-width:1060px;padding-block:6px 12px}
   .partida{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"info carta" "acoes carta";grid-template-rows:auto 1fr;column-gap:12px;align-items:start}
   .col-info{grid-area:info;gap:6px}.col-carta{grid-area:carta}.col-acoes{grid-area:acoes;position:static;background:none;padding:0}
-  .partida .topo{display:none}.placar b{font-size:20px}.placar span{display:none}.relogio{width:72px;height:72px}.relogio b{width:52px;height:52px;font-size:26px}.relogio.fim b{font-size:30px}.relogio.critico b{font-size:34px}
+  .partida .topo{display:none}.placar b{font-size:20px}.placar span{display:none}.relogio{width:72px;height:72px}.relogio b{width:52px;height:52px;font-size:26px}.relogio.fim b{font-size:30px}.relogio.critico b{font-size:34px}.relogio small{bottom:17px;font-size:7px}
   .acoes button{min-height:52px;font-size:18px}.carta{padding:7px;gap:4px}.carta .palavra{font-size:24px;padding:5px;margin-bottom:8px}.carta ul{gap:3px;padding:5px}.carta li{font-size:15px;padding:1px}.rodape-fixo{position:static}
 }
 @media (max-height:740px) and (orientation:portrait){
   .partida .relogio{width:84px;height:84px}.partida .relogio b{width:60px;height:60px;font-size:30px}.partida .relogio.fim b{font-size:36px}.partida .relogio.critico b{font-size:40px}
   .carta .palavra{padding:6px;font-size:26px}.carta li{font-size:16px;padding:1px 6px}.carta ul{gap:4px;padding:6px}.placar span{display:none}
+}
+@media (max-height:680px) and (orientation:portrait){
+  #app[data-tela=turno]{gap:6px;padding-block:max(6px,env(safe-area-inset-top,0px)) max(6px,env(safe-area-inset-bottom,0px))}
+  #app[data-tela=turno] .partida{gap:6px}
+  #app[data-tela=turno] .partida .topo{display:none}
+  #app[data-tela=turno] .col-info,#app[data-tela=turno] .col-carta,#app[data-tela=turno] .col-acoes{gap:6px}
+  #app[data-tela=turno] .placar{gap:5px}
+  #app[data-tela=turno] .placar li{padding:2px}
+  #app[data-tela=turno] .placar b{font-size:22px}
+  #app[data-tela=turno] .relogio-linha{gap:10px}
+  #app[data-tela=turno] .relogio{width:72px;height:72px}
+  #app[data-tela=turno] .relogio b{width:52px;height:52px;font-size:26px}
+  #app[data-tela=turno] .relogio.fim b{font-size:30px}
+  #app[data-tela=turno] .relogio.critico b{font-size:34px}
+  #app[data-tela=turno] .relogio small{bottom:17px;font-size:7px}
+  #app[data-tela=turno] .carta{padding:6px;gap:4px}
+  #app[data-tela=turno] .selo{font-size:12px}
+  #app[data-tela=turno] .carta .palavra{padding:5px;font-size:24px;margin-bottom:7px}
+  #app[data-tela=turno] .carta ul{gap:3px;padding:5px}
+  #app[data-tela=turno] .carta li{font-size:14px;line-height:1.15;padding:1px 5px}
+  #app[data-tela=turno] .col-acoes{position:static;padding:0;background:none}
+  #app[data-tela=turno] .acoes{gap:6px}
+  #app[data-tela=turno] .acoes button{min-height:48px;font-size:18px;padding:6px 8px}
 }
 /* aparelho com redução de movimento: nada decorativo se mexe */
 @media (prefers-reduced-motion:reduce){.m-corpo,.m-corpo img,.m-selo,.carta.nova,.medalha-nova i{animation:none!important}}
@@ -280,11 +309,16 @@ button:active:not(:disabled){transform:translateY(3px) scale(.985);box-shadow:0 
 .filtro button[aria-pressed=true]{background:var(--manga);color:var(--tinta)}
 
 @media (max-height:680px) and (orientation:portrait){
-  #app[data-tela=inicio]{gap:10px;padding-block:12px}
-  #app[data-tela=inicio] .capa{gap:6px}
-  #app[data-tela=inicio] .logo{max-width:250px}
-  #app[data-tela=inicio] .menu-grade,#app[data-tela=inicio] .menu-grade>.pilha{gap:9px}
-  #app[data-tela=inicio] .atalhos button{min-height:60px;padding-block:7px}
+  #app[data-tela=inicio]{gap:6px;padding-block:max(6px,env(safe-area-inset-top,0px)) max(6px,env(safe-area-inset-bottom,0px))}
+  #app[data-tela=inicio] .capa{gap:4px}
+  #app[data-tela=inicio] .logo{max-width:180px}
+  #app[data-tela=inicio] .menu-grade,#app[data-tela=inicio] .menu-grade>.pilha{gap:5px}
+  #app[data-tela=inicio] .menu-grade .painel{padding:8px;gap:6px}
+  #app[data-tela=inicio] .menu-grade button.grande{min-height:48px;padding:8px 10px;font-size:18px}
+  #app[data-tela=inicio] .atalhos{gap:6px}
+  #app[data-tela=inicio] .atalhos button{min-height:44px;padding:4px 2px}
+  #app[data-tela=inicio] .atalhos i{font-size:20px}
+  #app[data-tela=inicio] .atalhos svg{width:20px;height:20px}
 }
 @media (orientation:landscape) and (max-height:500px){
   #app[data-tela=inicio]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:center;align-items:center;gap:18px;max-width:900px}
@@ -293,6 +327,8 @@ button:active:not(:disabled){transform:translateY(3px) scale(.985);box-shadow:0 
   #app[data-tela=inicio] .logo{max-width:260px}
 }
 </style>
+</head>
+<body>
 <main id="app"></main>
 <div id="pisca" aria-hidden="true"></div><div id="carimbo" aria-hidden="true"></div>
 <div id="alarme" role="alertdialog" aria-label="Tempo esgotado" hidden><svg viewBox="0 0 200 200" aria-hidden="true" stroke="#25104a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M60 168l-18 22M140 168l18 22" fill="none"/><g class="sino"><path d="M22 66q-8-44 46-42z" fill="#ffbf1f"/><path d="M178 66q8-44-46-42z" fill="#ffbf1f"/></g><path d="M100 38V18M82 16h36" fill="none"/><circle cx="100" cy="108" r="74" fill="#ff2f6d"/><circle cx="100" cy="108" r="54" fill="#fff"/><path d="M100 108V70M100 108l26 16" fill="none"/><circle cx="100" cy="108" r="5" fill="#25104a"/></svg><h2>TEMPO ESGOTADO!</h2><button type="button" class="b-manga" data-do="fecharalarme">Ver o resultado</button></div>
@@ -1469,3 +1505,5 @@ button:active:not(:disabled){transform:translateY(3px) scale(.985);box-shadow:0 
   if ('serviceWorker' in navigator && window.DESENROLA_PWA && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => { });
 })();
 </script>
+</body>
+</html>

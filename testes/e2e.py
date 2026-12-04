@@ -8,6 +8,7 @@ ok=[];bad=[]
 def check(n,c,extra=''):
     (ok if c else bad).append(n); print(('OK   ' if c else 'FALHA'),n,extra)
 check('raiz e site usam o mesmo build',open('index.html','rb').read()==open('site/index.html','rb').read())
+check('viewport bloqueia zoom', 'maximum-scale=1' in open('index.html',encoding='utf-8').read() and 'user-scalable=no' in open('index.html',encoding='utf-8').read())
 with sync_playwright() as p:
     b=p.chromium.launch()
     def nova(reduce='no-preference',vp=(390,844)):
@@ -50,6 +51,8 @@ with sync_playwright() as p:
         clica(pg,'begin'); pg.wait_for_selector('.carta')
         check(f'{modo}: carta nova aparece com classe de entrada',pg.locator('.carta.nova').count()==1)
         check(f'{modo}: cronômetro informa os segundos',pg.locator('.relogio small').inner_text().lower()=='segundos')
+        rel=pg.evaluate("""(()=>{const c=document.querySelector('.relogio').getBoundingClientRect(),b=document.querySelector('.relogio b').getBoundingClientRect(),s=document.querySelector('.relogio small').getBoundingClientRect();return s.top>=b.top&&s.bottom<=b.bottom&&s.left>=b.left&&s.right<=b.right})()""")
+        check(f'{modo}: rótulo segundos fica dentro do mostrador',rel)
         txt=pg.inner_text('.carta')
         if modo=='mimica': check('mimica: carta sem lista de proibidas',pg.locator('.carta ul').count()==0 and 'mímica' in txt.lower())
         else: check(f'{modo}: carta com 5 proibidas',pg.locator('.carta ul li').count()==5)
@@ -66,6 +69,10 @@ with sync_playwright() as p:
             pg.add_style_tag(content='.confete,.fantasma{display:none!important}')
             pg.wait_for_timeout(550)
             pg.screenshot(path='testes/capturas/turno-classico.png',full_page=True)
+            pg.set_viewport_size({'width':320,'height':568}); pg.wait_for_timeout(100)
+            check('partida em celular baixo sem rolagem vertical',vertical_overflow(pg)<=0,str(vertical_overflow(pg)))
+            check('partida em celular baixo sem rolagem horizontal',overflow(pg)<=0,str(overflow(pg)))
+            check('partida em celular baixo mantém ações visíveis',pg.locator('.col-acoes button:visible').count()>=3)
         ctx.close()
     # alertas do cronômetro
     for red in ['no-preference','reduce']:
@@ -80,6 +87,11 @@ with sync_playwright() as p:
     a=pg.inner_text('.carta .palavra'); clica(pg,'hit'); pg.wait_for_timeout(200)
     pg.reload(); pg.wait_for_selector('[data-do=continuar]'); clica(pg,'continuar'); pg.wait_for_timeout(500)
     check('recuperação: tela de jogo volta',pg.locator('[data-do=resume],[data-do=begin],.carta').count()>0)
+    if pg.locator('[data-do=menu]').count():
+        clica(pg,'menu'); clica(pg,'menu'); pg.wait_for_selector('[data-do=local]')
+        pg.set_viewport_size({'width':320,'height':568}); pg.wait_for_timeout(100)
+        check('início com partida salva sem rolagem em celular baixo',vertical_overflow(pg)<=0,str(vertical_overflow(pg)))
+        check('início com partida salva mantém atalhos visíveis',pg.locator('.atalhos button:visible').count()==6)
     ctx.close()
     # telas e responsividade
     for nome,vp in {'celular':(360,740),'celular-baixo':(320,568),'iphone':(390,844),'paisagem':(844,390),'tablet':(768,1024),'notebook':(1366,768),'desktop':(1920,1080)}.items():

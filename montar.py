@@ -18,10 +18,10 @@ corpo=f'''<main id="app"></main>
 js=''.join('<script>\n'+r('src/'+f)+'</script>\n' for f in JS)
 estilo='<style>\n'+r('src/estilo.css')+'</style>\n'
 os.makedirs('previa',exist_ok=True);shutil.rmtree('site',ignore_errors=True);os.makedirs('site')
-open('previa/desenrola.html','w',encoding='utf-8').write('<title>DESENROLA!</title>\n'+fontes+estilo+corpo+'<script>'+marca+'</script>\n'+js)
+open('previa/desenrola.html','w',encoding='utf-8').write('<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">\n<title>DESENROLA!</title>\n'+fontes+estilo+'</head>\n<body>\n'+corpo+'<script>'+marca+'</script>\n'+js+'</body>\n</html>')
 icones=['icone-192.png','icone-512.png','icone-maskable.png','apple-touch-icon.png','favicon.png','logo.png']
 for i in icones: shutil.copy('marca/'+i,'site/'+i)
-index=('<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n<title>DESENROLA!</title>\n'
+index=('<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">\n<title>DESENROLA!</title>\n'
  '<meta name="description" content="O jogo em que falar é fácil… até não poder!">\n<meta name="theme-color" content="#6d28d9">\n<link rel="icon" href="favicon.png">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">\n<link rel="manifest" href="manifest.webmanifest">\n'
  +fontes+estilo+'</head>\n<body>\n'+corpo+'<script src="config.js"></script>\n<script>window.DESENROLA_PWA=true;'+marca+'</script>\n'+js+'</body>\n</html>\n')
 open('site/index.html','w',encoding='utf-8').write(index)

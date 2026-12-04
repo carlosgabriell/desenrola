@@ -75,3 +75,9 @@ Cobertura final:
 - Fundo pontilhado restaurado e coberto por verificação E2E.
 - Saídas de publicação marcadas como geradas para que o GitHub Linguist dê peso aos fontes reais.
 - Configuração da Vercel define publicação estática a partir da raiz sem executar o script Python durante o deploy.
+- A tela inicial em celular baixo fica sem rolagem também quando há uma partida salva; os seis atalhos continuam visíveis.
+- O turno compacto em telas de até 680 px remove a sobreposição dos controles e mantém carta, cronômetro e ações visíveis sem rolagem.
+- O rótulo “segundos” foi reposicionado dentro do mostrador; o viewport impede zoom por gesto em todas as telas, inclusive no arquivo de prévia.
+- E2E agora confere zoom, o rótulo no mostrador, a partida em 320x568 e a home compacta com partida salva.
+- Saída final validada: `montar.py` concluiu (`previa 457 KB`), `node --test testes/regras.test.js` passou com `23` testes e `python testes/e2e.py` terminou com `PASSOU 68 FALHOU 0`.
+- Capturas atualizadas e conferidas no Chromium: `testes/capturas/turno-classico.png` e `testes/capturas/inicio-celular-baixo.png`; sem teste em aparelho físico.
