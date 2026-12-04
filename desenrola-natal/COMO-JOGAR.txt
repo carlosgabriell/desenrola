@@ -1,0 +1,13 @@
+DESENROLA! - como publicar e jogar
+
+PUBLICAR NA VERCEL (gratis)
+  Opcao A (arrastar): vercel.com/new nao aceita arrastar; use a Opcao B ou o Netlify Drop (app.netlify.com/drop).
+  Opcao B (linha de comando): instale Node, abra um terminal NESTA pasta e rode:  npx vercel --prod
+           (responda as perguntas; "Output directory": .  e sem build command)
+  Opcao C (GitHub): suba esta pasta num repositorio e importe em vercel.com/new
+           (Framework: Other, sem build command, output directory: .)
+
+JOGAR
+  - Um celular: "Jogar em um celular".
+  - Cada um no seu: uma pessoa cria a sala e os outros entram com o codigo de 4 letras.
+    O celular de quem criou deve ficar aberto, com a tela ligada. A sala nao tem senha.
