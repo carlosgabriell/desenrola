@@ -1,1 +1,11 @@
-{ "liveServer.settings.root": "/site", "liveServer.settings.port": 5500, "files.eol": "\n", "editor.tabSize": 2 }
+{
+  "liveServer.settings.root": "/site",
+  "liveServer.settings.port": 5500,
+  "files.eol": "\n",
+  "editor.tabSize": 2,
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "index.html": "COMO-JOGAR.txt, config.js, manifest.webmanifest, sw.js, favicon.png, apple-touch-icon.png, icone-192.png, icone-512.png, icone-maskable.png, logo.png",
+    "montar.py": "montar_cartas.py"
+  }
+}

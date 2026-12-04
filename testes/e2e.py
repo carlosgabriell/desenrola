@@ -33,6 +33,7 @@ with sync_playwright() as p:
     pg.evaluate('(dados)=>localStorage.setItem("des2_dados",JSON.stringify(dados))',{'v':2,'partidas':[],'conquistas':{},'times':times,'total':0,'recentes':[]})
     pg.reload(); pg.wait_for_selector('[data-do=local]')
     check('início: sem rolagem vertical em celular',vertical_overflow(pg)<=0,str(vertical_overflow(pg)))
+    check('fundo pontilhado presente','radial-gradient' in pg.evaluate('getComputedStyle(document.body).backgroundImage'))
     clica(pg,'tela','ranking')
     pg.evaluate('window.scrollTo(0,document.documentElement.scrollHeight)')
     check('ranking: teste começa após rolar a lista',pg.evaluate('scrollY')>0)

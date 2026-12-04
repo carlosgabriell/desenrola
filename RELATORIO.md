@@ -70,5 +70,8 @@ Cobertura final:
 - Início agora centraliza melhor os elementos, reduz espaçamentos em telas baixas e usa composição lado a lado em paisagem.
 - Cronômetro exibe a unidade em segundos.
 - O build sincroniza os arquivos da raiz (GitHub Pages) com `site/`; o E2E abre a página da raiz.
-- E2E inclui dados longos no ranking e viewport móvel baixo; última execução: 23 testes de regras e 56 verificações E2E aprovados.
+- E2E inclui dados longos no ranking e viewport móvel baixo; última execução: 23 testes de regras e 57 verificações E2E aprovados.
 - Captura adicional em `testes/capturas/inicio-celular-baixo.png`.
+- Fundo pontilhado restaurado e coberto por verificação E2E.
+- Saídas de publicação marcadas como geradas para que o GitHub Linguist dê peso aos fontes reais.
+- Configuração da Vercel define publicação estática a partir da raiz sem executar o script Python durante o deploy.

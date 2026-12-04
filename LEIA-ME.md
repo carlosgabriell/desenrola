@@ -8,6 +8,12 @@ Sem framework: HTML/CSS/JS puro. Precisa só de **Node 18+** (testes) e **Python
 3. Botão direito em `site/index.html` > **Open with Live Server**. Para testar várias abas na mesma máquina: `index.html?teste=1`.
 4. `npm test` roda os testes das regras (`testes/regras.test.js`).
 
+## Organização do projeto
+- `src/`, `pacotes/` e `marca/` são os arquivos-fonte.
+- `montar.py` e `montar_cartas.py` (Python) geram os arquivos publicáveis na raiz e em `site/`; não edite esses builds manualmente.
+- `.vscode/settings.json` agrupa no Explorer os artefatos ao lado de `index.html` e os scripts auxiliares junto ao build principal.
+- `.gitattributes` exclui builds gerados das estatísticas de linguagem do GitHub, para destacar o código-fonte Python, JavaScript e CSS.
+
 ## Onde está cada coisa
 | Arquivo | O que faz |
 |---|---|
